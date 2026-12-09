@@ -32,7 +32,7 @@ const Navbar = () => {
             <a
               href="https://wa.me/916264682508?text=Hello%20Crusherbook%2C%20I%20want%20to%20know%20more%20about%20crusher%20software."
               target="_blank"
-              rel="noreferrer"
+              rel="nofollow noreferrer"
               className="inline-flex items-center gap-2 bg-green-600 text-white px-5 py-2 rounded-full font-semibold shadow-md hover:bg-green-700 hover:shadow-green-600/30 hover:-translate-y-0.5 transition-all text-sm"
             >
               <MessageCircle size={17} />
@@ -42,7 +42,7 @@ const Navbar = () => {
             <a
               href="https://app.crusherbook.com"
               target="_blank"
-              rel="noreferrer"
+              rel="nofollow noreferrer"
               className="bg-brand-orange text-white px-6 py-2 rounded-full font-semibold shadow-lg hover:shadow-orange-500/30 hover:-translate-y-0.5 transition-all text-sm"
             >
               Login

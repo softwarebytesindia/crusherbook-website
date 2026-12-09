@@ -10,6 +10,16 @@ import Features from './pages/Features';
 import KeywordLanding from './pages/KeywordLanding';
 import CrusherErpBuyingGuide from './pages/CrusherErpBuyingGuide';
 import { landingPages } from './data/landingPages';
+import StoneCrusherManagementSoftware from './pages/StoneCrusherManagementSoftware';
+import CrusherWeighbridgeSoftware from "./pages/CrusherWeighbridgeSoftware";
+import CrusherBillingSoftware from './pages/CrusherBillingSoftware';
+import StoneCrusherAccountingSoftware from './pages/StoneCrusherAccountingSoftware';
+import CrusherProductionTrackingSoftware from './pages/CrusherProductionTrackingSoftware';
+import CrusherPayrollSoftware from './pages/CrusherPayrollSoftware';
+import QuarryManagementSoftware from './pages/QuarryManagementSoftware';
+
+
+
 
 function App() {
   return (
@@ -23,6 +33,13 @@ function App() {
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/how-to-choose-crusher-plant-erp-software" element={<CrusherErpBuyingGuide />} />
+          <Route path="/stone-crusher-management-software" element={<StoneCrusherManagementSoftware />} />
+          <Route path="/crusher-weighbridge-software" element={<CrusherWeighbridgeSoftware />} />
+          <Route path="/crusher-billing-software" element={<CrusherBillingSoftware />} />
+          <Route path="/stone-crusher-accounting-software" element={<StoneCrusherAccountingSoftware />} />
+          <Route path="/crusher-plant-payroll-software" element={<CrusherPayrollSoftware />} />
+          <Route path="/quarry-management-software" element={<QuarryManagementSoftware />} />
+          <Route path="/crusher-plant-diesel-consumption-tracking-software" element={<CrusherProductionTrackingSoftware />} />
           {landingPages.map(({ slug }) => (
             <Route key={slug} path={`/${slug}`} element={<KeywordLanding key={slug} slug={slug} />} />
           ))}

@@ -263,6 +263,113 @@ const softwareAppSchema = {
   ],
 };
 
+
+const faqSchemaJson = `
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is CrusherBook?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stone crusher management software for India that brings slips, billing, stock, ledgers, expenses and profit into one software, with WhatsApp bills and reminders (some features are only available with advanced plans)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which is the best stone crusher management software in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The best software is the one that matches how your plant works: weighbridge slips, per ton and cft billing, party ledger and daily profit. CrusherBook is built specifically for Indian crushers, so start a free trial and compare it with any other option."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does crusher management software cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prices vary by features and number of plants. CrusherBook plans run from Rs 9,999 to Rs 13,999 per year, with no hidden setup fee. The pricing section above shows what each plan includes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it support weighbridge (dharam kanta) integration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. On the Enterprise plan, weights come straight from your weighbridge into the slip. On the Advanced plan, you can photograph a slip and let AI read it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I bill per ton and per cubic feet (cft)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Create bills per ton or per cft for each party and material at their own rate, with GST. This removes manual calculation and rate mistakes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I manage more than one crusher plant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Enterprise plan manages several plants from one login and compares sales, stock and expenses plant by plant. Each plant's data stays separate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does CrusherBook send bills and payment reminders on WhatsApp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Bills and payment reminders go to parties on WhatsApp straight from the software, automatically on the Advanced plan, which helps you recover outstanding payments faster."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the software available in Hindi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. CrusherBook works in Hindi and English, so your munshi, accountant and staff can use the language they are comfortable with."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on mobile?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The mobile app lets you enter slips, check ledgers and view reports from your phone, and the software also works on a computer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my crusher data safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, your crusher data is safe. CrusherBook is secure, cloud-based software that protects your operational data using several layers of security."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I move data from registers, Excel or Tally?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Our team helps you start with opening balances for parties and stock, and can import your data from Excel and Tally."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a free trial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Start a 14-day free trial. Our team sets up your plant and you test it on your own slips."
+      }
+    }
+  ]
+}
+`;
+
+
 const buildFaqSchema = (items) => ({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -275,6 +382,15 @@ const buildFaqSchema = (items) => ({
     },
   })),
 });
+
+// Renders structured data as a JSON-LD script tag. Works on its own, without the Seo component.
+// "<" is escaped so the JSON can never close the script tag early.
+const JsonLd = ({ data }) => (
+  <script
+    type="application/ld+json"
+    dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }}
+  />
+);
 
 const sectionHeading = 'text-2xl sm:text-3xl md:text-4xl lg:text-[2.2rem] font-bold text-brand-navy mb-4 sm:mb-6 leading-tight';
 const sectionLead = 'text-sm sm:text-base md:text-lg leading-relaxed text-brand-slate';
@@ -316,8 +432,19 @@ const Home = () => {
           'stone crusher software price',
           'crusher hisab app',
         ]}
-        schema={[softwareAppSchema, buildFaqSchema(faqItems)]}
+        schema={softwareAppSchema}
       />
+
+      {/* FAQ structured data. Rendered here directly so it does not depend on the Seo component. */}
+      <JsonLd data={buildFaqSchema(faqItems)} />
+
+
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{ __html: faqSchemaJson }}
+/>
+
+
       <MarketingHero />
 
       {/* What is CrusherBook */}
@@ -574,17 +701,28 @@ const Home = () => {
               const open = expandedFAQ === index;
               return (
                 <div key={item.question} className="rounded-xl border border-gray-200 bg-white shadow-sm hover:shadow-md transition-shadow">
-                  <button
-                    type="button"
-                    onClick={() => setExpandedFAQ(open ? -1 : index)}
-                    aria-expanded={open}
-                    className="w-full text-left p-5 sm:p-6 flex items-center justify-between gap-3"
-                  >
-                    <h3 className="text-base sm:text-lg font-bold text-brand-navy">{item.question}</h3>
-                    <ChevronDown className={`h-5 w-5 shrink-0 text-brand-navy transition-transform ${open ? 'rotate-180' : ''}`} />
-                  </button>
+                  {/* The heading wraps the button (a heading inside a button is invalid HTML) */}
+                  <h3>
+                    <button
+                      type="button"
+                      onClick={() => setExpandedFAQ(open ? -1 : index)}
+                      aria-expanded={open}
+                      aria-controls={`faq-panel-${index}`}
+                      id={`faq-button-${index}`}
+                      className="w-full text-left p-5 sm:p-6 flex items-center justify-between gap-3"
+                    >
+                      <span className="text-base sm:text-lg font-bold text-brand-navy">{item.question}</span>
+                      <ChevronDown className={`h-5 w-5 shrink-0 text-brand-navy transition-transform ${open ? 'rotate-180' : ''}`} aria-hidden />
+                    </button>
+                  </h3>
                   {/* Kept in the DOM when closed so crawlers read every answer */}
-                  <div hidden={!open} className="border-t border-gray-100 px-5 py-4 sm:px-6 sm:py-5">
+                  <div
+                    id={`faq-panel-${index}`}
+                    role="region"
+                    aria-labelledby={`faq-button-${index}`}
+                    hidden={!open}
+                    className="border-t border-gray-100 px-5 py-4 sm:px-6 sm:py-5"
+                  >
                     <p className="text-sm sm:text-base leading-relaxed text-brand-slate">{item.answer}</p>
                   </div>
                 </div>

@@ -41,9 +41,9 @@ const Footer = () => {
               ERP software for rock crusher plants — automate workflow, manage stock, and grow productivity from anywhere.
             </p>
             <div className="mt-3 flex gap-2">
-              <a href="https://www.instagram.com/crusherbook/" target="_blank" rel="noreferrer" className="flex h-7 w-7 items-center justify-center rounded-md bg-white/10 text-white/60 transition-colors hover:bg-gradient-to-br hover:from-[#F58529] hover:via-[#DD2A7B] hover:to-[#8134AF] hover:text-white [&_svg]:h-3.5 [&_svg]:w-3.5" aria-label="CrusherBook Instagram"><InstagramIcon /></a>
-              <a href="https://www.facebook.com/crusherbook" target="_blank" rel="noreferrer" className="flex h-7 w-7 items-center justify-center rounded-md bg-white/10 text-white/60 transition-colors hover:bg-[#1877F2] hover:text-white [&_svg]:h-3.5 [&_svg]:w-3.5" aria-label="CrusherBook Facebook"><FacebookIcon /></a>
-              <a href="https://x.com/crusherbook" target="_blank" rel="noreferrer" className="flex h-7 w-7 items-center justify-center rounded-md bg-white/10 text-white/60 transition-colors hover:bg-black hover:text-white [&_svg]:h-3.5 [&_svg]:w-3.5" aria-label="CrusherBook X"><XIcon /></a>
+              <a rel="nofollow" href="https://www.instagram.com/crusherbook/" target="_blank"  className="flex h-7 w-7 items-center justify-center rounded-md bg-white/10 text-white/60 transition-colors hover:bg-gradient-to-br hover:from-[#F58529] hover:via-[#DD2A7B] hover:to-[#8134AF] hover:text-white [&_svg]:h-3.5 [&_svg]:w-3.5" aria-label="CrusherBook Instagram"><InstagramIcon /></a>
+              <a rel="nofollow" href="https://www.facebook.com/crusherbook" target="_blank"  className="flex h-7 w-7 items-center justify-center rounded-md bg-white/10 text-white/60 transition-colors hover:bg-[#1877F2] hover:text-white [&_svg]:h-3.5 [&_svg]:w-3.5" aria-label="CrusherBook Facebook"><FacebookIcon /></a>
+              <a rel="nofollow" href="https://x.com/crusherbook" target="_blank" className="flex h-7 w-7 items-center justify-center rounded-md bg-white/10 text-white/60 transition-colors hover:bg-black hover:text-white [&_svg]:h-3.5 [&_svg]:w-3.5" aria-label="CrusherBook X"><XIcon /></a>
             </div>
           </div>
 
@@ -97,15 +97,15 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Phone size={14} className="shrink-0 text-brand-orange" />
-                <a href="tel:+916264682508" className="text-white/50 hover:text-brand-orange transition-colors">6264682508</a>
+                <a rel="nofollow" href="tel:+916264682508" className="text-white/50 hover:text-brand-orange transition-colors">6264682508</a>
               </li>
               <li className="flex items-center gap-2">
                 <Phone size={14} className="shrink-0 text-brand-orange opacity-0" />
-                <a href="tel:+919202469725" className="text-white/50 hover:text-brand-orange transition-colors">9202469725</a>
+                <a rel="nofollow" href="tel:+919202469725" className="text-white/50 hover:text-brand-orange transition-colors">9202469725</a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail size={14} className="shrink-0 text-brand-orange" />
-                <a href="mailto:softwarebytesindia@gmail.com" className="break-all text-white/50 hover:text-brand-orange transition-colors">softwarebytesindia@gmail.com</a>
+                <a rel="nofollow" href="mailto:softwarebytesindia@gmail.com" className="break-all text-white/50 hover:text-brand-orange transition-colors">softwarebytesindia@gmail.com</a>
               </li>
             </ul>
           </div>

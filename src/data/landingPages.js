@@ -2,64 +2,64 @@
 // at /<slug>. Keep copy unique per page — duplicate text across these hurts ranking.
 
 export const landingPages = [
-  {
-    slug: 'stone-crusher-management-software',
-    navLabel: 'Stone Crusher Management Software',
-    seoTitle: 'Stone Crusher Management Software for Plant Owners',
-    description:
-      'Stone crusher management software to run sales slips, boulder entry, stock, party ledger, diesel & expenses from one screen. Free demo on WhatsApp.',
-    keywords: [
-      'stone crusher management software',
-      'crusher management system',
-      'crusher plant management software',
-      'stone crusher software',
-      'crusher plant software India',
-      'stone crusher management system',
-    ],
-    eyebrow: 'Crusher Management System',
-    h1: 'Stone Crusher Management Software That Runs Your Whole Plant',
-    intro:
-      'CrusherBook replaces the registers, slip books, and Excel sheets at your crusher with one simple system. Every truck, every boulder load, every rupee spent on diesel and every party balance is recorded the moment it happens — so you see the real position of your plant from your phone, anytime.',
-    painTitle: 'Problems every crusher owner knows',
-    painPoints: [
-      {
-        title: 'Slips go missing',
-        text: 'Paper sales slips and boulder slips get lost, torn, or entered twice. At month end, dispatch never matches billing.',
-      },
-      {
-        title: 'No idea of real stock',
-        text: 'How much 20mm, 40mm, dust, or GSB is actually lying in the yard? Without live stock, you either over-promise or lose orders.',
-      },
-      {
-        title: 'Owner must be on site',
-        text: 'If you are not at the plant, you do not know what was sold, who took material on credit, or how much diesel was used.',
-      },
-    ],
-    featuresTitle: 'Everything a crusher plant needs to manage',
-    features: [
-      { icon: 'truck', title: 'Sales slip & dispatch', text: 'Create sales slips with vehicle number, material, weight, rate, and party in seconds. Every dispatch goes straight into stock and ledger.' },
-      { icon: 'mountain', title: 'Boulder entry', text: 'Record every boulder load from mines or suppliers with vehicle, weight, and rate, so raw material cost is always known.' },
-      { icon: 'boxes', title: 'Live stock of every size', text: 'See stock of each product — 10mm, 20mm, 40mm, dust, GSB, WMM — updated automatically after every sale and production entry.' },
-      { icon: 'users', title: 'Party ledger', text: 'Know what each customer and supplier owes you, with full transaction history and one-tap WhatsApp balance reminders.' },
-      { icon: 'fuel', title: 'Diesel & expenses', text: 'Log diesel, spare parts, labour, and electricity expenses by group. The diesel consumption report shows where fuel is going.' },
-      { icon: 'userCog', title: 'Employee access control', text: 'Give supervisors and munshis their own login with only the screens they need — pricing and profit stay private.' },
-    ],
-    stepsTitle: 'How crusher management works in CrusherBook',
-    steps: [
-      { title: 'Boulder comes in', text: 'Boulder entry records supplier, vehicle, and weight — raw material stock goes up.' },
-      { title: 'Material is crushed', text: 'Material-used entries convert boulder into finished sizes in stock.' },
-      { title: 'Truck is dispatched', text: 'Sales slip is created (or read from a slip photo by AI) and stock goes down.' },
-      { title: 'Money is tracked', text: 'Receipts and payments update the party ledger; daybook and profit report update instantly.' },
-    ],
-    faq: [
-      { question: 'What is stone crusher management software?', answer: 'It is software built specifically for crusher plants to record sales dispatch, boulder purchase, production, stock, party accounts, and expenses in one place instead of registers and Excel. CrusherBook is designed around the daily workflow of Indian stone crusher plants.' },
-      { question: 'Can I use CrusherBook on my mobile phone?', answer: 'Yes. CrusherBook works on mobile, tablet, and computer. Owners usually check the daybook, stock, and party balances on their phone while staff do entries at the plant.' },
-      { question: 'Do I need a weighbridge to use it?', answer: 'No. You can start with manual or slip-photo entry. If you have a weighbridge, the Enterprise plan adds weighbridge integration so weights come in without retyping.' },
-      { question: 'How long does it take to start?', answer: 'Most plants start the same day. Our team helps you add your products, parties, and opening balances over a WhatsApp or phone call.' },
-      { question: 'Can I manage more than one crusher?', answer: 'Yes. The Enterprise plan supports multi-plant management with combined stock and profit reports.' },
-    ],
-    related: ['stone-crusher-accounting-software', 'crusher-billing-software', 'crusher-hisab-kitab-app'],
-  },
+  // {
+  //   slug: 'stone-crusher-management-software',
+  //   navLabel: 'Stone Crusher Management Software',
+  //   seoTitle: 'Stone Crusher Management Software for Plant Owners',
+  //   description:
+  //     'Stone crusher management software to run sales slips, boulder entry, stock, party ledger, diesel & expenses from one screen. Free demo on WhatsApp.',
+  //   keywords: [
+  //     'stone crusher management software',
+  //     'crusher management system',
+  //     'crusher plant management software',
+  //     'stone crusher software',
+  //     'crusher plant software India',
+  //     'stone crusher management system',
+  //   ],
+  //   eyebrow: 'Crusher Management System',
+  //   h1: 'Stone Crusher Management Software That Runs Your Whole Plant',
+  //   intro:
+  //     'CrusherBook replaces the registers, slip books, and Excel sheets at your crusher with one simple system. Every truck, every boulder load, every rupee spent on diesel and every party balance is recorded the moment it happens — so you see the real position of your plant from your phone, anytime.',
+  //   painTitle: 'Problems every crusher owner knows',
+  //   painPoints: [
+  //     {
+  //       title: 'Slips go missing',
+  //       text: 'Paper sales slips and boulder slips get lost, torn, or entered twice. At month end, dispatch never matches billing.',
+  //     },
+  //     {
+  //       title: 'No idea of real stock',
+  //       text: 'How much 20mm, 40mm, dust, or GSB is actually lying in the yard? Without live stock, you either over-promise or lose orders.',
+  //     },
+  //     {
+  //       title: 'Owner must be on site',
+  //       text: 'If you are not at the plant, you do not know what was sold, who took material on credit, or how much diesel was used.',
+  //     },
+  //   ],
+  //   featuresTitle: 'Everything a crusher plant needs to manage',
+  //   features: [
+  //     { icon: 'truck', title: 'Sales slip & dispatch', text: 'Create sales slips with vehicle number, material, weight, rate, and party in seconds. Every dispatch goes straight into stock and ledger.' },
+  //     { icon: 'mountain', title: 'Boulder entry', text: 'Record every boulder load from mines or suppliers with vehicle, weight, and rate, so raw material cost is always known.' },
+  //     { icon: 'boxes', title: 'Live stock of every size', text: 'See stock of each product — 10mm, 20mm, 40mm, dust, GSB, WMM — updated automatically after every sale and production entry.' },
+  //     { icon: 'users', title: 'Party ledger', text: 'Know what each customer and supplier owes you, with full transaction history and one-tap WhatsApp balance reminders.' },
+  //     { icon: 'fuel', title: 'Diesel & expenses', text: 'Log diesel, spare parts, labour, and electricity expenses by group. The diesel consumption report shows where fuel is going.' },
+  //     { icon: 'userCog', title: 'Employee access control', text: 'Give supervisors and munshis their own login with only the screens they need — pricing and profit stay private.' },
+  //   ],
+  //   stepsTitle: 'How crusher management works in CrusherBook',
+  //   steps: [
+  //     { title: 'Boulder comes in', text: 'Boulder entry records supplier, vehicle, and weight — raw material stock goes up.' },
+  //     { title: 'Material is crushed', text: 'Material-used entries convert boulder into finished sizes in stock.' },
+  //     { title: 'Truck is dispatched', text: 'Sales slip is created (or read from a slip photo by AI) and stock goes down.' },
+  //     { title: 'Money is tracked', text: 'Receipts and payments update the party ledger; daybook and profit report update instantly.' },
+  //   ],
+  //   faq: [
+  //     { question: 'What is stone crusher management software?', answer: 'It is software built specifically for crusher plants to record sales dispatch, boulder purchase, production, stock, party accounts, and expenses in one place instead of registers and Excel. CrusherBook is designed around the daily workflow of Indian stone crusher plants.' },
+  //     { question: 'Can I use CrusherBook on my mobile phone?', answer: 'Yes. CrusherBook works on mobile, tablet, and computer. Owners usually check the daybook, stock, and party balances on their phone while staff do entries at the plant.' },
+  //     { question: 'Do I need a weighbridge to use it?', answer: 'No. You can start with manual or slip-photo entry. If you have a weighbridge, the Enterprise plan adds weighbridge integration so weights come in without retyping.' },
+  //     { question: 'How long does it take to start?', answer: 'Most plants start the same day. Our team helps you add your products, parties, and opening balances over a WhatsApp or phone call.' },
+  //     { question: 'Can I manage more than one crusher?', answer: 'Yes. The Enterprise plan supports multi-plant management with combined stock and profit reports.' },
+  //   ],
+  //   related: ['stone-crusher-accounting-software', 'crusher-billing-software', 'crusher-hisab-kitab-app'],
+  // },
   {
     slug: 'stone-crusher-accounting-software',
     navLabel: 'Stone Crusher Accounting Software',
@@ -175,118 +175,118 @@ export const landingPages = [
     ],
     related: ['crusher-weighbridge-software', 'stone-crusher-accounting-software', 'stone-crusher-management-software'],
   },
-  {
-    slug: 'crusher-weighbridge-software',
-    navLabel: 'Crusher Weighbridge Software',
-    seoTitle: 'Weighbridge Software for Stone Crusher Plants',
-    description:
-      'Weighbridge software for stone crushers: capture gross, tare and net weight, link every weighment to billing, stock and party ledger. Book a demo today.',
-    keywords: [
-      'weighbridge software for crusher',
-      'crusher weighbridge software',
-      'weighbridge billing software',
-      'weighbridge integration software',
-      'dharam kanta software',
-      'weighbridge slip software',
-    ],
-    eyebrow: 'Weighbridge + Crusher',
-    h1: 'Weighbridge Software Connected to Your Crusher Billing',
-    intro:
-      'A weighbridge on its own only prints a slip. CrusherBook connects each weighment to the sale, the stock, and the party account — so the weight on the scale is exactly what gets billed and exactly what leaves your stock.',
-    painTitle: 'Where weighbridge data leaks',
-    painPoints: [
-      {
-        title: 'Weights typed twice',
-        text: 'The dharam kanta prints one slip and billing is typed again. Every retype is a chance for a wrong number.',
-      },
-      {
-        title: 'Tare weight tricks',
-        text: 'Without saved tare weights per vehicle, it is hard to spot loads that do not add up.',
-      },
-      {
-        title: 'Slips not reconciled',
-        text: 'Weighbridge slips, sales slips, and stock registers are rarely matched, so leakage goes unnoticed.',
-      },
-    ],
-    featuresTitle: 'Weighbridge features in CrusherBook',
-    features: [
-      { icon: 'scale', title: 'Gross, tare & net', text: 'Record gross and tare weight for each vehicle; net weight is calculated for billing.' },
-      { icon: 'truck', title: 'Vehicle tare memory', text: 'Saved vehicles remember their tare weight so repeat trips are quick and consistent.' },
-      { icon: 'camera', title: 'Slip photo to entry', text: 'Click the kanta slip — AI reads the weight and vehicle number and fills the entry.' },
-      { icon: 'boxes', title: 'Linked to stock', text: 'Every outgoing weighment reduces stock of that product automatically.' },
-      { icon: 'mountain', title: 'Inward boulder weight', text: 'Incoming boulder loads are weighed and recorded against the supplier.' },
-      { icon: 'chart', title: 'Weight-wise reports', text: 'See material dispatched by day, party, vehicle, or product from the recorded weights.' },
-    ],
-    stepsTitle: 'Weighbridge-to-bill flow',
-    steps: [
-      { title: 'Vehicle on scale', text: 'Vehicle is identified and tare weight is loaded.' },
-      { title: 'Loaded weight', text: 'Gross weight is recorded after loading.' },
-      { title: 'Net & bill', text: 'Net weight becomes the sale quantity with the party’s rate.' },
-      { title: 'Stock & ledger', text: 'Stock goes down and the party ledger goes up — nothing retyped.' },
-    ],
-    faq: [
-      { question: 'Does CrusherBook work with my existing weighbridge?', answer: 'Yes. You can start by entering or photographing the weighbridge slip. The Enterprise plan adds weighbridge integration for faster weight capture — talk to us about your weighbridge model.' },
-      { question: 'Is weighbridge software included in all plans?', answer: 'Manual weight entry is in every plan. AI slip photo entry is part of the Advanced and Enterprise plans, and weighbridge integration is on the Enterprise plan.' },
-      { question: 'Can I use it for boulder purchase weighments too?', answer: 'Yes. Inward boulder weighments are recorded against suppliers and added to raw material stock.' },
-    ],
-    related: ['crusher-billing-software', 'stone-crusher-management-software', 'quarry-management-software'],
-  },
-  {
-    slug: 'quarry-management-software',
-    navLabel: 'Quarry Management Software',
-    seoTitle: 'Quarry Management Software for Mines & Crushers',
-    description:
-      'Quarry management software for boulder from mines, crushing, dispatch, royalty, diesel and vehicle tracking. Simple cloud software for Indian quarries.',
-    keywords: [
-      'quarry management software',
-      'quarry software India',
-      'mines and crusher software',
-      'quarry and crusher ERP',
-      'mining crusher management software',
-      'quarry billing software',
-    ],
-    eyebrow: 'Quarry + Crusher',
-    h1: 'Quarry Management Software for Mines and Crusher Units',
-    intro:
-      'When you run both a quarry and a crusher, material moves from the mine face to the crusher to the customer. CrusherBook tracks every step — boulder from the mine, material used in crushing, finished stock, dispatch, royalty, and the diesel your machines burn.',
-    painTitle: 'Challenges of running a quarry',
-    painPoints: [
-      {
-        title: 'Mine to crusher gap',
-        text: 'Boulder extracted and boulder crushed are rarely compared, hiding losses and theft.',
-      },
-      {
-        title: 'Heavy diesel cost',
-        text: 'Excavators, loaders, dumpers, and DG sets burn diesel all day with little accountability.',
-      },
-      {
-        title: 'Compliance pressure',
-        text: 'Royalty and transit records must match dispatch, and manual registers make that painful.',
-      },
-    ],
-    featuresTitle: 'Built for quarry operations',
-    features: [
-      { icon: 'mountain', title: 'Boulder tracking', text: 'Record boulder from your own mines or from outside suppliers, with vehicle and weight.' },
-      { icon: 'factory', title: 'Material used / production', text: 'Material-used entries show how much boulder went into crushing and what came out.' },
-      { icon: 'fuel', title: 'Diesel consumption report', text: 'Track diesel issued to each machine and vehicle and spot unusual consumption.' },
-      { icon: 'landmark', title: 'Royalty records', text: 'Keep royalty tracked alongside dispatch for compliance and audits.' },
-      { icon: 'truck', title: 'Vehicle management', text: 'Maintain your dumpers, tippers, and hired vehicles with trip-wise records.' },
-      { icon: 'building', title: 'Multi-site view', text: 'Manage more than one quarry or crusher with combined reports on the Enterprise plan.' },
-    ],
-    stepsTitle: 'Mine to money, tracked',
-    steps: [
-      { title: 'Extract', text: 'Boulder from the mine is recorded as inward stock.' },
-      { title: 'Crush', text: 'Material used converts boulder into finished aggregate sizes.' },
-      { title: 'Dispatch', text: 'Sales slips reduce stock and record royalty and party.' },
-      { title: 'Review', text: 'Diesel, expenses, and P&L show what each tonne really cost.' },
-    ],
-    faq: [
-      { question: 'Is CrusherBook suitable for small quarries?', answer: 'Yes. Plans start at Rs 9,999 per year and the software is simple enough for a single munshi to run.' },
-      { question: 'Can I track diesel for each machine?', answer: 'Yes. Record diesel issued against machines or vehicles and use the diesel consumption report to compare usage.' },
-      { question: 'Can I manage both mine and crusher in one account?', answer: 'Yes. Boulder inward, crushing, and dispatch are all part of the same flow, and multi-plant is available on the Enterprise plan.' },
-    ],
-    related: ['quarry-crusher-management-software', 'crusher-weighbridge-software', 'stone-crusher-accounting-software'],
-  },
+  // {
+  //   slug: 'crusher-weighbridge-software',
+  //   navLabel: 'Crusher Weighbridge Software',
+  //   seoTitle: 'Weighbridge Software for Stone Crusher Plants',
+  //   description:
+  //     'Weighbridge software for stone crushers: capture gross, tare and net weight, link every weighment to billing, stock and party ledger. Book a demo today.',
+  //   keywords: [
+  //     'weighbridge software for crusher',
+  //     'crusher weighbridge software',
+  //     'weighbridge billing software',
+  //     'weighbridge integration software',
+  //     'dharam kanta software',
+  //     'weighbridge slip software',
+  //   ],
+  //   eyebrow: 'Weighbridge + Crusher',
+  //   h1: 'Weighbridge Software Connected to Your Crusher Billing',
+  //   intro:
+  //     'A weighbridge on its own only prints a slip. CrusherBook connects each weighment to the sale, the stock, and the party account — so the weight on the scale is exactly what gets billed and exactly what leaves your stock.',
+  //   painTitle: 'Where weighbridge data leaks',
+  //   painPoints: [
+  //     {
+  //       title: 'Weights typed twice',
+  //       text: 'The dharam kanta prints one slip and billing is typed again. Every retype is a chance for a wrong number.',
+  //     },
+  //     {
+  //       title: 'Tare weight tricks',
+  //       text: 'Without saved tare weights per vehicle, it is hard to spot loads that do not add up.',
+  //     },
+  //     {
+  //       title: 'Slips not reconciled',
+  //       text: 'Weighbridge slips, sales slips, and stock registers are rarely matched, so leakage goes unnoticed.',
+  //     },
+  //   ],
+  //   featuresTitle: 'Weighbridge features in CrusherBook',
+  //   features: [
+  //     { icon: 'scale', title: 'Gross, tare & net', text: 'Record gross and tare weight for each vehicle; net weight is calculated for billing.' },
+  //     { icon: 'truck', title: 'Vehicle tare memory', text: 'Saved vehicles remember their tare weight so repeat trips are quick and consistent.' },
+  //     { icon: 'camera', title: 'Slip photo to entry', text: 'Click the kanta slip — AI reads the weight and vehicle number and fills the entry.' },
+  //     { icon: 'boxes', title: 'Linked to stock', text: 'Every outgoing weighment reduces stock of that product automatically.' },
+  //     { icon: 'mountain', title: 'Inward boulder weight', text: 'Incoming boulder loads are weighed and recorded against the supplier.' },
+  //     { icon: 'chart', title: 'Weight-wise reports', text: 'See material dispatched by day, party, vehicle, or product from the recorded weights.' },
+  //   ],
+  //   stepsTitle: 'Weighbridge-to-bill flow',
+  //   steps: [
+  //     { title: 'Vehicle on scale', text: 'Vehicle is identified and tare weight is loaded.' },
+  //     { title: 'Loaded weight', text: 'Gross weight is recorded after loading.' },
+  //     { title: 'Net & bill', text: 'Net weight becomes the sale quantity with the party’s rate.' },
+  //     { title: 'Stock & ledger', text: 'Stock goes down and the party ledger goes up — nothing retyped.' },
+  //   ],
+  //   faq: [
+  //     { question: 'Does CrusherBook work with my existing weighbridge?', answer: 'Yes. You can start by entering or photographing the weighbridge slip. The Enterprise plan adds weighbridge integration for faster weight capture — talk to us about your weighbridge model.' },
+  //     { question: 'Is weighbridge software included in all plans?', answer: 'Manual weight entry is in every plan. AI slip photo entry is part of the Advanced and Enterprise plans, and weighbridge integration is on the Enterprise plan.' },
+  //     { question: 'Can I use it for boulder purchase weighments too?', answer: 'Yes. Inward boulder weighments are recorded against suppliers and added to raw material stock.' },
+  //   ],
+  //   related: ['crusher-billing-software', 'stone-crusher-management-software', 'quarry-management-software'],
+  // },
+  // {
+  //   slug: 'quarry-management-software',
+  //   navLabel: 'Quarry Management Software',
+  //   seoTitle: 'Quarry Management Software for Mines & Crushers',
+  //   description:
+  //     'Quarry management software for boulder from mines, crushing, dispatch, royalty, diesel and vehicle tracking. Simple cloud software for Indian quarries.',
+  //   keywords: [
+  //     'quarry management software',
+  //     'quarry software India',
+  //     'mines and crusher software',
+  //     'quarry and crusher ERP',
+  //     'mining crusher management software',
+  //     'quarry billing software',
+  //   ],
+  //   eyebrow: 'Quarry + Crusher',
+  //   h1: 'Quarry Management Software for Mines and Crusher Units',
+  //   intro:
+  //     'When you run both a quarry and a crusher, material moves from the mine face to the crusher to the customer. CrusherBook tracks every step — boulder from the mine, material used in crushing, finished stock, dispatch, royalty, and the diesel your machines burn.',
+  //   painTitle: 'Challenges of running a quarry',
+  //   painPoints: [
+  //     {
+  //       title: 'Mine to crusher gap',
+  //       text: 'Boulder extracted and boulder crushed are rarely compared, hiding losses and theft.',
+  //     },
+  //     {
+  //       title: 'Heavy diesel cost',
+  //       text: 'Excavators, loaders, dumpers, and DG sets burn diesel all day with little accountability.',
+  //     },
+  //     {
+  //       title: 'Compliance pressure',
+  //       text: 'Royalty and transit records must match dispatch, and manual registers make that painful.',
+  //     },
+  //   ],
+  //   featuresTitle: 'Built for quarry operations',
+  //   features: [
+  //     { icon: 'mountain', title: 'Boulder tracking', text: 'Record boulder from your own mines or from outside suppliers, with vehicle and weight.' },
+  //     { icon: 'factory', title: 'Material used / production', text: 'Material-used entries show how much boulder went into crushing and what came out.' },
+  //     { icon: 'fuel', title: 'Diesel consumption report', text: 'Track diesel issued to each machine and vehicle and spot unusual consumption.' },
+  //     { icon: 'landmark', title: 'Royalty records', text: 'Keep royalty tracked alongside dispatch for compliance and audits.' },
+  //     { icon: 'truck', title: 'Vehicle management', text: 'Maintain your dumpers, tippers, and hired vehicles with trip-wise records.' },
+  //     { icon: 'building', title: 'Multi-site view', text: 'Manage more than one quarry or crusher with combined reports on the Enterprise plan.' },
+  //   ],
+  //   stepsTitle: 'Mine to money, tracked',
+  //   steps: [
+  //     { title: 'Extract', text: 'Boulder from the mine is recorded as inward stock.' },
+  //     { title: 'Crush', text: 'Material used converts boulder into finished aggregate sizes.' },
+  //     { title: 'Dispatch', text: 'Sales slips reduce stock and record royalty and party.' },
+  //     { title: 'Review', text: 'Diesel, expenses, and P&L show what each tonne really cost.' },
+  //   ],
+  //   faq: [
+  //     { question: 'Is CrusherBook suitable for small quarries?', answer: 'Yes. Plans start at Rs 9,999 per year and the software is simple enough for a single munshi to run.' },
+  //     { question: 'Can I track diesel for each machine?', answer: 'Yes. Record diesel issued against machines or vehicles and use the diesel consumption report to compare usage.' },
+  //     { question: 'Can I manage both mine and crusher in one account?', answer: 'Yes. Boulder inward, crushing, and dispatch are all part of the same flow, and multi-plant is available on the Enterprise plan.' },
+  //   ],
+  //   related: ['quarry-crusher-management-software', 'crusher-weighbridge-software', 'stone-crusher-accounting-software'],
+  // },
   {
     slug: 'quarry-crusher-management-software',
     navLabel: 'Quarry Crusher Software',
@@ -344,63 +344,65 @@ export const landingPages = [
     ],
     related: ['best-quarry-crusher-management-software', 'quarry-management-software', 'crusher-weighbridge-software'],
   },
-  {
-    slug: 'best-quarry-crusher-management-software',
-    navLabel: 'Best Quarry Crusher Software',
-    seoTitle: 'Best Quarry Crusher Management Software: What to Look For',
-    description:
-      'How to choose the best quarry crusher management software: the must-have features, questions to ask before you buy, and how CrusherBook covers each one.',
-    keywords: [
-      'best quarry crusher management software',
-      'best crusher management software',
-      'best quarry software India',
-      'top stone crusher software',
-      'how to choose crusher software',
-      'quarry crusher software comparison',
-    ],
-    eyebrow: 'Buyer\'s Guide',
-    h1: 'Best Quarry Crusher Management Software: A Practical Buyer\'s Guide',
-    intro:
-      'The best quarry crusher management software is not the one with the longest feature list. It is the one your munshi will actually use every day, that matches how slips, trucks and credit really work at a quarry, and that shows the owner the true balance of every party. Use this checklist to compare any option, including ours.',
-    painTitle: 'Signs your current system is not the best fit',
-    painPoints: [
-      {
-        title: 'Built for factories, not quarries',
-        text: 'Generic ERP and billing tools have no idea of gross and tare, boulder per trip, aggregate sizes or royalty, so staff work around them.',
-      },
-      {
-        title: 'Too hard for the yard',
-        text: 'If entering one slip takes many screens, the munshi goes back to the register and the software becomes a second job.',
-      },
-      {
-        title: 'Numbers that do not agree',
-        text: 'Stock in one sheet, hire payments in another, party balances in Tally: the totals never match and nobody trusts the report.',
-      },
-    ],
-    featuresTitle: 'What the best quarry crusher software must have',
-    features: [
-      { icon: 'scale', title: 'Weighbridge-first entry', text: 'Gross, tare and net straight from the slip, with photo reading so a slip is entered in seconds. CrusherBook reads slip photos with AI on the Advanced plan.' },
-      { icon: 'boxes', title: 'Stock by aggregate size', text: 'Boulder in, material used and every sale should move stock for 10mm, 20mm, 40mm, WMM, GSB and dust automatically.' },
-      { icon: 'truck', title: 'Real truck hire, not a notes field', text: 'Per-trip, per-ton or monthly rent, with breakdown days and part months handled. CrusherBook charges monthly rent day by day in the owner\'s ledger.' },
-      { icon: 'book', title: 'One ledger for every party', text: 'Customers, boulder suppliers and truck owners in a single Dr / Cr ledger that can be shared on WhatsApp in one tap.' },
-      { icon: 'userCog', title: 'Staff logins with limits', text: 'Each munshi or supervisor sees only the screens you allow, so rates and profit stay with the owner.' },
-      { icon: 'chart', title: 'Profit you can trust', text: 'Sales less boulder, hire, diesel and expenses in one report, with Excel export for your accountant on the Advanced plan.' },
-    ],
-    stepsTitle: 'How to choose in four steps',
-    steps: [
-      { title: 'List your day', text: 'Write down every slip, truck and payment your crusher handles on a normal day.' },
-      { title: 'Ask for a live demo', text: 'Have the vendor enter your own slips in front of you, not a prepared sample.' },
-      { title: 'Let the munshi try', text: 'The person who enters slips should test it for a day before you decide.' },
-      { title: 'Check the ledger', text: 'At the end, every party balance should match what you know. If it does, you have found the right fit.' },
-    ],
-    faq: [
-      { question: 'Which is the best quarry crusher management software?', answer: 'The best one is the one that fits your quarry: weighbridge-first slip entry, stock by aggregate size, proper truck hire, one ledger for every party and simple staff logins. Compare options against that list. CrusherBook was built around exactly these needs for Indian quarry crushers.' },
-      { question: 'Should I choose general accounting software instead?', answer: 'General accounting software handles invoices and GST well, but it does not understand weighbridge slips, boulder per trip, aggregate stock or truck rent. Most quarry crushers keep their accountant\'s tool and use crusher software for the day-to-day work.' },
-      { question: 'How long does it take to start?', answer: 'Most crushers start entering slips on the first day after a short demo. Opening balances and vehicles can be added as you go.' },
-      { question: 'What does CrusherBook cost?', answer: 'Plans start at Rs 9,999 per year, with a free demo first so you can test it on your own slips before you pay.' },
-    ],
-    related: ['quarry-crusher-management-software', 'stone-crusher-management-software', 'crusher-weighbridge-software'],
-  },
+
+  // {
+  //   slug: 'best-quarry-crusher-management-software',
+  //   navLabel: 'Best Quarry Crusher Software',
+  //   seoTitle: 'Best Quarry Crusher Management Software: What to Look For',
+  //   description:
+  //     'How to choose the best quarry crusher management software: the must-have features, questions to ask before you buy, and how CrusherBook covers each one.',
+  //   keywords: [
+  //     'best quarry crusher management software',
+  //     'best crusher management software',
+  //     'best quarry software India',
+  //     'top stone crusher software',
+  //     'how to choose crusher software',
+  //     'quarry crusher software comparison',
+  //   ],
+  //   eyebrow: 'Buyer\'s Guide',
+  //   h1: 'Best Quarry Crusher Management Software: A Practical Buyer\'s Guide',
+  //   intro:
+  //     'The best quarry crusher management software is not the one with the longest feature list. It is the one your munshi will actually use every day, that matches how slips, trucks and credit really work at a quarry, and that shows the owner the true balance of every party. Use this checklist to compare any option, including ours.',
+  //   painTitle: 'Signs your current system is not the best fit',
+  //   painPoints: [
+  //     {
+  //       title: 'Built for factories, not quarries',
+  //       text: 'Generic ERP and billing tools have no idea of gross and tare, boulder per trip, aggregate sizes or royalty, so staff work around them.',
+  //     },
+  //     {
+  //       title: 'Too hard for the yard',
+  //       text: 'If entering one slip takes many screens, the munshi goes back to the register and the software becomes a second job.',
+  //     },
+  //     {
+  //       title: 'Numbers that do not agree',
+  //       text: 'Stock in one sheet, hire payments in another, party balances in Tally: the totals never match and nobody trusts the report.',
+  //     },
+  //   ],
+  //   featuresTitle: 'What the best quarry crusher software must have',
+  //   features: [
+  //     { icon: 'scale', title: 'Weighbridge-first entry', text: 'Gross, tare and net straight from the slip, with photo reading so a slip is entered in seconds. CrusherBook reads slip photos with AI on the Advanced plan.' },
+  //     { icon: 'boxes', title: 'Stock by aggregate size', text: 'Boulder in, material used and every sale should move stock for 10mm, 20mm, 40mm, WMM, GSB and dust automatically.' },
+  //     { icon: 'truck', title: 'Real truck hire, not a notes field', text: 'Per-trip, per-ton or monthly rent, with breakdown days and part months handled. CrusherBook charges monthly rent day by day in the owner\'s ledger.' },
+  //     { icon: 'book', title: 'One ledger for every party', text: 'Customers, boulder suppliers and truck owners in a single Dr / Cr ledger that can be shared on WhatsApp in one tap.' },
+  //     { icon: 'userCog', title: 'Staff logins with limits', text: 'Each munshi or supervisor sees only the screens you allow, so rates and profit stay with the owner.' },
+  //     { icon: 'chart', title: 'Profit you can trust', text: 'Sales less boulder, hire, diesel and expenses in one report, with Excel export for your accountant on the Advanced plan.' },
+  //   ],
+  //   stepsTitle: 'How to choose in four steps',
+  //   steps: [
+  //     { title: 'List your day', text: 'Write down every slip, truck and payment your crusher handles on a normal day.' },
+  //     { title: 'Ask for a live demo', text: 'Have the vendor enter your own slips in front of you, not a prepared sample.' },
+  //     { title: 'Let the munshi try', text: 'The person who enters slips should test it for a day before you decide.' },
+  //     { title: 'Check the ledger', text: 'At the end, every party balance should match what you know. If it does, you have found the right fit.' },
+  //   ],
+  //   faq: [
+  //     { question: 'Which is the best quarry crusher management software?', answer: 'The best one is the one that fits your quarry: weighbridge-first slip entry, stock by aggregate size, proper truck hire, one ledger for every party and simple staff logins. Compare options against that list. CrusherBook was built around exactly these needs for Indian quarry crushers.' },
+  //     { question: 'Should I choose general accounting software instead?', answer: 'General accounting software handles invoices and GST well, but it does not understand weighbridge slips, boulder per trip, aggregate stock or truck rent. Most quarry crushers keep their accountant\'s tool and use crusher software for the day-to-day work.' },
+  //     { question: 'How long does it take to start?', answer: 'Most crushers start entering slips on the first day after a short demo. Opening balances and vehicles can be added as you go.' },
+  //     { question: 'What does CrusherBook cost?', answer: 'Plans start at Rs 9,999 per year, with a free demo first so you can test it on your own slips before you pay.' },
+  //   ],
+  //   related: ['quarry-crusher-management-software', 'stone-crusher-management-software', 'crusher-weighbridge-software'],
+  // },
+
   {
     slug: 'stone-crusher-management-app',
     navLabel: 'Stone Crusher App',
@@ -575,66 +577,66 @@ export const landingPages = [
     ],
     related: ['stone-crusher-management-app', 'quarry-crusher-management-software', 'stone-crusher-management-software'],
   },
-  {
-    slug: 'vehicle-maintenance-reminder-app-for-crusher-plant',
-    navLabel: 'Vehicle Maintenance Reminders',
-    seoTitle: 'Vehicle Maintenance Reminder App for Crusher Plant',
-    description:
-      'Get reminded before every dumper, loader, JCB, tipper and DG set is due for service by KM, hours or date, and before insurance, fitness, permit or PUC expires.',
-    keywords: [
-      'vehicle maintenance reminder app for crusher plant',
-      'vehicle service reminder app',
-      'crusher plant vehicle maintenance software',
-      'JCB loader service reminder',
-      'truck insurance fitness permit expiry reminder',
-      'dumper maintenance schedule app',
-      'gaadi service reminder app',
-    ],
-    eyebrow: 'Service & Document Reminders',
-    h1: 'Vehicle Maintenance Reminder App for Crusher Plants',
-    intro:
-      'A crusher plant runs on its machines. When a loader misses its oil change or a tipper is stopped at a checkpost because its fitness expired, the whole dispatch line waits. CrusherBook remembers every service and every paper for you: it watches the KM and hour meter readings you already enter, counts the days to each expiry, and warns you on the app and on WhatsApp before anything falls due.',
-    painTitle: 'Why machines break down at the worst time',
-    painPoints: [
-      {
-        title: 'Service dates live in the mechanic\'s head',
-        text: 'Engine oil, filters and greasing are due every few hundred hours, but nobody tracks the hours, so service happens only after a breakdown.',
-      },
-      {
-        title: 'Papers expire without notice',
-        text: 'Insurance, fitness, permit, PUC and road tax each expire on a different date. One missed date means a challan, a seized truck or an accident with no cover.',
-      },
-      {
-        title: 'Repair money with no history',
-        text: 'Spares and labour are paid in cash, so you cannot tell which old dumper is eating money and should be sold.',
-      },
-    ],
-    featuresTitle: 'How CrusherBook keeps every machine on time',
-    features: [
-      { icon: 'wrench', title: 'Service due by KM, hours or days', text: 'Set a schedule per machine, like engine oil every 250 hours for the loader or every 10,000 km for the tipper. The next due point moves forward after each service.' },
-      { icon: 'gauge', title: 'Uses your meter readings', text: 'The daily KM and hour meter readings you already enter count down to the next service, so nobody has to calculate it by hand.' },
-      { icon: 'shield', title: 'Insurance, fitness, permit, PUC', text: 'Save the expiry date of every paper for every vehicle. Each one shows how many days are left and turns red when it is close.' },
-      { icon: 'bell', title: 'Due-soon list every morning', text: 'One screen shows what is overdue, what is due this week and what is coming, for all vehicles and the DG set together.' },
-      { icon: 'message', title: 'WhatsApp alerts', text: 'The owner and supervisor get a WhatsApp message before a service or a paper falls due. Automatic alerts are on the Advanced plan.' },
-      { icon: 'receipt', title: 'Service history and cost', text: 'Mark a service done with the cost, parts and workshop. See the full history and total maintenance spend of each machine.' },
-    ],
-    stepsTitle: 'How reminders work',
-    steps: [
-      { title: 'Add the vehicle', text: 'Pick the dumper, loader, JCB or DG set already in CrusherBook and add its service schedule and paper expiry dates.' },
-      { title: 'Readings come in', text: 'The supervisor enters meter readings as usual. CrusherBook counts KM and hours towards the next service.' },
-      { title: 'Reminder goes out', text: 'A few days or a few hours before the due point, the app shows it and WhatsApp sends a message.' },
-      { title: 'Mark it done', text: 'After the service, enter the cost and parts. The next due point is set automatically.' },
-    ],
-    faq: [
-      { question: 'What is a vehicle maintenance reminder app for a crusher plant?', answer: 'It is an app that remembers when each machine at the plant needs its next service and when each vehicle paper expires. It warns you in advance, so dumpers, loaders, JCBs and the DG set are serviced on time and trucks never run with expired insurance or fitness.' },
-      { question: 'Can it remind me by hour meter for JCB and loader?', answer: 'Yes. Machines like JCBs, loaders, excavators and the DG set are scheduled by running hours, trucks and dumpers by kilometres, and anything can also be scheduled by date, like every 90 days.' },
-      { question: 'Which vehicle papers can it track?', answer: 'Insurance, fitness certificate, permit, PUC, road tax, and any other document you add with its own expiry date.' },
-      { question: 'Will I get the reminder on WhatsApp?', answer: 'Every plan shows due and overdue items in the app. Automatic WhatsApp reminders to the owner and supervisor are part of the Advanced and Enterprise plans.' },
-      { question: 'Does it work for hired vehicles?', answer: 'Yes. You can keep paper expiry dates for hired trucks too, so you know a hired vehicle\'s insurance or fitness is valid before it carries your material.' },
-      { question: 'What does it cost?', answer: 'Maintenance and document reminders are part of CrusherBook, along with meter readings, diesel and repair expenses. Plans start at Rs 9,999 per year, with a free demo first.' },
-    ],
-    related: ['crusher-plant-vehicle-mileage-tracking-software', 'stone-crusher-fleet-management-software', 'crusher-plant-diesel-consumption-tracking-software'],
-  },
+  // {
+  //   slug: 'vehicle-maintenance-reminder-app-for-crusher-plant',
+  //   navLabel: 'Vehicle Maintenance Reminders',
+  //   seoTitle: 'Vehicle Maintenance Reminder App for Crusher Plant',
+  //   description:
+  //     'Get reminded before every dumper, loader, JCB, tipper and DG set is due for service by KM, hours or date, and before insurance, fitness, permit or PUC expires.',
+  //   keywords: [
+  //     'vehicle maintenance reminder app for crusher plant',
+  //     'vehicle service reminder app',
+  //     'crusher plant vehicle maintenance software',
+  //     'JCB loader service reminder',
+  //     'truck insurance fitness permit expiry reminder',
+  //     'dumper maintenance schedule app',
+  //     'gaadi service reminder app',
+  //   ],
+  //   eyebrow: 'Service & Document Reminders',
+  //   h1: 'Vehicle Maintenance Reminder App for Crusher Plants',
+  //   intro:
+  //     'A crusher plant runs on its machines. When a loader misses its oil change or a tipper is stopped at a checkpost because its fitness expired, the whole dispatch line waits. CrusherBook remembers every service and every paper for you: it watches the KM and hour meter readings you already enter, counts the days to each expiry, and warns you on the app and on WhatsApp before anything falls due.',
+  //   painTitle: 'Why machines break down at the worst time',
+  //   painPoints: [
+  //     {
+  //       title: 'Service dates live in the mechanic\'s head',
+  //       text: 'Engine oil, filters and greasing are due every few hundred hours, but nobody tracks the hours, so service happens only after a breakdown.',
+  //     },
+  //     {
+  //       title: 'Papers expire without notice',
+  //       text: 'Insurance, fitness, permit, PUC and road tax each expire on a different date. One missed date means a challan, a seized truck or an accident with no cover.',
+  //     },
+  //     {
+  //       title: 'Repair money with no history',
+  //       text: 'Spares and labour are paid in cash, so you cannot tell which old dumper is eating money and should be sold.',
+  //     },
+  //   ],
+  //   featuresTitle: 'How CrusherBook keeps every machine on time',
+  //   features: [
+  //     { icon: 'wrench', title: 'Service due by KM, hours or days', text: 'Set a schedule per machine, like engine oil every 250 hours for the loader or every 10,000 km for the tipper. The next due point moves forward after each service.' },
+  //     { icon: 'gauge', title: 'Uses your meter readings', text: 'The daily KM and hour meter readings you already enter count down to the next service, so nobody has to calculate it by hand.' },
+  //     { icon: 'shield', title: 'Insurance, fitness, permit, PUC', text: 'Save the expiry date of every paper for every vehicle. Each one shows how many days are left and turns red when it is close.' },
+  //     { icon: 'bell', title: 'Due-soon list every morning', text: 'One screen shows what is overdue, what is due this week and what is coming, for all vehicles and the DG set together.' },
+  //     { icon: 'message', title: 'WhatsApp alerts', text: 'The owner and supervisor get a WhatsApp message before a service or a paper falls due. Automatic alerts are on the Advanced plan.' },
+  //     { icon: 'receipt', title: 'Service history and cost', text: 'Mark a service done with the cost, parts and workshop. See the full history and total maintenance spend of each machine.' },
+  //   ],
+  //   stepsTitle: 'How reminders work',
+  //   steps: [
+  //     { title: 'Add the vehicle', text: 'Pick the dumper, loader, JCB or DG set already in CrusherBook and add its service schedule and paper expiry dates.' },
+  //     { title: 'Readings come in', text: 'The supervisor enters meter readings as usual. CrusherBook counts KM and hours towards the next service.' },
+  //     { title: 'Reminder goes out', text: 'A few days or a few hours before the due point, the app shows it and WhatsApp sends a message.' },
+  //     { title: 'Mark it done', text: 'After the service, enter the cost and parts. The next due point is set automatically.' },
+  //   ],
+  //   faq: [
+  //     { question: 'What is a vehicle maintenance reminder app for a crusher plant?', answer: 'It is an app that remembers when each machine at the plant needs its next service and when each vehicle paper expires. It warns you in advance, so dumpers, loaders, JCBs and the DG set are serviced on time and trucks never run with expired insurance or fitness.' },
+  //     { question: 'Can it remind me by hour meter for JCB and loader?', answer: 'Yes. Machines like JCBs, loaders, excavators and the DG set are scheduled by running hours, trucks and dumpers by kilometres, and anything can also be scheduled by date, like every 90 days.' },
+  //     { question: 'Which vehicle papers can it track?', answer: 'Insurance, fitness certificate, permit, PUC, road tax, and any other document you add with its own expiry date.' },
+  //     { question: 'Will I get the reminder on WhatsApp?', answer: 'Every plan shows due and overdue items in the app. Automatic WhatsApp reminders to the owner and supervisor are part of the Advanced and Enterprise plans.' },
+  //     { question: 'Does it work for hired vehicles?', answer: 'Yes. You can keep paper expiry dates for hired trucks too, so you know a hired vehicle\'s insurance or fitness is valid before it carries your material.' },
+  //     { question: 'What does it cost?', answer: 'Maintenance and document reminders are part of CrusherBook, along with meter readings, diesel and repair expenses. Plans start at Rs 9,999 per year, with a free demo first.' },
+  //   ],
+  //   related: ['crusher-plant-vehicle-mileage-tracking-software', 'stone-crusher-fleet-management-software', 'crusher-plant-diesel-consumption-tracking-software'],
+  // },
   {
     slug: 'crusher-plant-production-report-software',
     navLabel: 'Production Report Software',
@@ -693,64 +695,64 @@ export const landingPages = [
     ],
     related: ['crusher-plant-production-tracking-software', 'crusher-machine-production-tracking-software', 'crusher-weighbridge-software'],
   },
-  {
-    slug: 'crusher-plant-production-tracking-software',
-    navLabel: 'Plant Production Tracking',
-    seoTitle: 'Crusher Plant Production Tracking Software | Live, Every Day',
-    description:
-      'Track crusher plant production through the day: every boulder truck in, every load out, dump stock and diesel, entered on the phone and visible to the owner live. Made for Indian stone crushers.',
-    keywords: [
-      'crusher plant production tracking software',
-      'stone crusher production tracking',
-      'crusher production tracking app',
-      'track crusher production daily',
-      'crusher plant live production',
-      'crusher plant monitoring software',
-    ],
-    eyebrow: 'Live Through the Day',
-    h1: 'Crusher Plant Production Tracking Software',
-    intro:
-      'Production at a crusher plant is decided hour by hour: how many boulder trucks came in, how much went into the hopper, how many loads went out and whether the DG kept running. CrusherBook lets the munshi and supervisor enter each of these as it happens on their phones, so the owner can follow the plant during the day instead of waiting for the evening phone call.',
-    painTitle: 'Why production is hard to follow',
-    painPoints: [
-      {
-        title: 'The owner is not at the plant',
-        text: 'Production is known only when someone calls, and the figure given is often a rough guess.',
-      },
-      {
-        title: 'Entries made at the end of the day',
-        text: 'When slips are entered at night from memory, trucks are missed and the day\'s tonnage never matches.',
-      },
-      {
-        title: 'Stoppages nobody records',
-        text: 'A hopper jam or a power cut stops production, but without a record nobody can say how many hours were lost.',
-      },
-    ],
-    featuresTitle: 'What you can track as it happens',
-    features: [
-      { icon: 'mountain', title: 'Boulder trucks coming in', text: 'Every boulder truck is entered from its weighbridge slip with net weight, so tons received is known at any hour.' },
-      { icon: 'boxes', title: 'Dump and hopper', text: 'Boulder sent to the dump while the hopper is down, and fed back later, is tracked both ways.' },
-      { icon: 'truck', title: 'Loads going out', text: 'Every sale load is entered with size, weight and vehicle, so dispatch for the day builds up live.' },
-      { icon: 'gauge', title: 'DG running hours', text: 'Opening and closing hour meter readings of the DG set show how long the plant had power.' },
-      { icon: 'chart', title: 'Activity Center', text: 'Every entry of the day, in order, with the time it was made: boulder, sales, diesel, readings and payments.' },
-      { icon: 'userCog', title: 'Staff entries on the phone', text: 'Munshis and supervisors enter from their own logins and see only the screens you allow.' },
-    ],
-    stepsTitle: 'How tracking works through the day',
-    steps: [
-      { title: 'Start of shift', text: 'Opening meter readings of the DG set and loaders are entered.' },
-      { title: 'During the day', text: 'Each truck in and out is entered at the weighbridge as it leaves.' },
-      { title: 'Owner check', text: 'The owner opens the dashboard or Activity Center on the phone at any time.' },
-      { title: 'End of day', text: 'Closing readings are added and the day\'s totals are complete.' },
-    ],
-    faq: [
-      { question: 'What is crusher plant production tracking software?', answer: 'It is software where the plant\'s staff enter boulder in, loads out, dump movements, diesel and meter readings as they happen, so the owner can follow the day\'s production live instead of waiting for a written report.' },
-      { question: 'Can I see today\'s production while I am away from the plant?', answer: 'Yes. The dashboard shows today\'s boulder, sales size-wise and money in and out, and the Activity Center lists every entry with its time, on any phone or laptop.' },
-      { question: 'How is this different from a production report?', answer: 'Tracking is following the plant during the day as entries come in. The same entries then make the daily and monthly production reports.' },
-      { question: 'Do my staff need training?', answer: 'Very little. They enter slips the way they write them today, from their own phones.' },
-      { question: 'What does it cost?', answer: 'Plans start at Rs 9,999 per year, with a free demo first.' },
-    ],
-    related: ['crusher-plant-production-report-software', 'crusher-machine-production-tracking-software', 'crusher-weighbridge-software'],
-  },
+  // {
+  //   slug: 'crusher-plant-production-tracking-software',
+  //   navLabel: 'Plant Production Tracking',
+  //   seoTitle: 'Crusher Plant Production Tracking Software | Live, Every Day',
+  //   description:
+  //     'Track crusher plant production through the day: every boulder truck in, every load out, dump stock and diesel, entered on the phone and visible to the owner live. Made for Indian stone crushers.',
+  //   keywords: [
+  //     'crusher plant production tracking software',
+  //     'stone crusher production tracking',
+  //     'crusher production tracking app',
+  //     'track crusher production daily',
+  //     'crusher plant live production',
+  //     'crusher plant monitoring software',
+  //   ],
+  //   eyebrow: 'Live Through the Day',
+  //   h1: 'Crusher Plant Production Tracking Software',
+  //   intro:
+  //     'Production at a crusher plant is decided hour by hour: how many boulder trucks came in, how much went into the hopper, how many loads went out and whether the DG kept running. CrusherBook lets the munshi and supervisor enter each of these as it happens on their phones, so the owner can follow the plant during the day instead of waiting for the evening phone call.',
+  //   painTitle: 'Why production is hard to follow',
+  //   painPoints: [
+  //     {
+  //       title: 'The owner is not at the plant',
+  //       text: 'Production is known only when someone calls, and the figure given is often a rough guess.',
+  //     },
+  //     {
+  //       title: 'Entries made at the end of the day',
+  //       text: 'When slips are entered at night from memory, trucks are missed and the day\'s tonnage never matches.',
+  //     },
+  //     {
+  //       title: 'Stoppages nobody records',
+  //       text: 'A hopper jam or a power cut stops production, but without a record nobody can say how many hours were lost.',
+  //     },
+  //   ],
+  //   featuresTitle: 'What you can track as it happens',
+  //   features: [
+  //     { icon: 'mountain', title: 'Boulder trucks coming in', text: 'Every boulder truck is entered from its weighbridge slip with net weight, so tons received is known at any hour.' },
+  //     { icon: 'boxes', title: 'Dump and hopper', text: 'Boulder sent to the dump while the hopper is down, and fed back later, is tracked both ways.' },
+  //     { icon: 'truck', title: 'Loads going out', text: 'Every sale load is entered with size, weight and vehicle, so dispatch for the day builds up live.' },
+  //     { icon: 'gauge', title: 'DG running hours', text: 'Opening and closing hour meter readings of the DG set show how long the plant had power.' },
+  //     { icon: 'chart', title: 'Activity Center', text: 'Every entry of the day, in order, with the time it was made: boulder, sales, diesel, readings and payments.' },
+  //     { icon: 'userCog', title: 'Staff entries on the phone', text: 'Munshis and supervisors enter from their own logins and see only the screens you allow.' },
+  //   ],
+  //   stepsTitle: 'How tracking works through the day',
+  //   steps: [
+  //     { title: 'Start of shift', text: 'Opening meter readings of the DG set and loaders are entered.' },
+  //     { title: 'During the day', text: 'Each truck in and out is entered at the weighbridge as it leaves.' },
+  //     { title: 'Owner check', text: 'The owner opens the dashboard or Activity Center on the phone at any time.' },
+  //     { title: 'End of day', text: 'Closing readings are added and the day\'s totals are complete.' },
+  //   ],
+  //   faq: [
+  //     { question: 'What is crusher plant production tracking software?', answer: 'It is software where the plant\'s staff enter boulder in, loads out, dump movements, diesel and meter readings as they happen, so the owner can follow the day\'s production live instead of waiting for a written report.' },
+  //     { question: 'Can I see today\'s production while I am away from the plant?', answer: 'Yes. The dashboard shows today\'s boulder, sales size-wise and money in and out, and the Activity Center lists every entry with its time, on any phone or laptop.' },
+  //     { question: 'How is this different from a production report?', answer: 'Tracking is following the plant during the day as entries come in. The same entries then make the daily and monthly production reports.' },
+  //     { question: 'Do my staff need training?', answer: 'Very little. They enter slips the way they write them today, from their own phones.' },
+  //     { question: 'What does it cost?', answer: 'Plans start at Rs 9,999 per year, with a free demo first.' },
+  //   ],
+  //   related: ['crusher-plant-production-report-software', 'crusher-machine-production-tracking-software', 'crusher-weighbridge-software'],
+  // },
   {
     slug: 'crusher-machine-production-tracking-software',
     navLabel: 'Machine Production Tracking',
@@ -925,64 +927,64 @@ export const landingPages = [
     ],
     related: ['stone-crusher-accounting-software', 'crusher-plant-vehicle-mileage-tracking-software', 'crusher-plant-production-report-software'],
   },
-  {
-    slug: 'crusher-plant-diesel-consumption-tracking-software',
-    navLabel: 'Diesel Consumption Tracking',
-    seoTitle: 'Crusher Plant Diesel Consumption Tracking Software',
-    description:
-      'Track diesel at your crusher plant: diesel bought, diesel given to the DG set and each vehicle, diesel left in stock and its cost, day by day. Made for Indian stone crushers.',
-    keywords: [
-      'crusher plant diesel consumption tracking software',
-      'diesel consumption tracking software',
-      'crusher diesel management',
-      'DG set diesel consumption',
-      'diesel stock register software',
-      'vehicle diesel tracking crusher',
-    ],
-    eyebrow: 'Diesel In, Diesel Out',
-    h1: 'Crusher Plant Diesel Consumption Tracking Software',
-    intro:
-      'Diesel is one of the biggest bills at a crusher plant. It comes in by tanker or barrel and goes out to the DG set, loaders, JCBs, dumpers and tractors, often from one drum with one register. CrusherBook keeps every litre bought and every litre given in one place, so you always know how much diesel is left, where it went today and what the plant is spending on it.',
-    painTitle: 'Where diesel goes missing',
-    painPoints: [
-      {
-        title: 'One register for many machines',
-        text: 'Litres are written in a notebook at the drum, and adding them up machine by machine at month end never happens.',
-      },
-      {
-        title: 'Stock that does not match',
-        text: 'Diesel bought minus diesel given should equal what is in the drum. Without a running stock, the difference is never noticed.',
-      },
-      {
-        title: 'DG diesel nobody checks',
-        text: 'The DG set burns the most diesel on power-cut days, but its fills are mixed in with the vehicles and never totalled on their own.',
-      },
-    ],
-    featuresTitle: 'How CrusherBook tracks diesel',
-    features: [
-      { icon: 'fuel', title: 'Diesel stock, always current', text: 'Diesel bought through Purchase adds to stock and every litre given takes it out, so the diesel in hand is always shown.' },
-      { icon: 'factory', title: 'DG set diesel', text: 'Diesel to the DG set is recorded on its own, with today, 7 days, 30 days and lifetime totals.' },
-      { icon: 'truck', title: 'Vehicle-wise diesel', text: 'Every loader, JCB, dumper and tractor has its own diesel total and fill history, the most used first.' },
-      { icon: 'chart', title: 'Day-wise report', text: 'Each day shows diesel to the DG set, vehicles and the plant, and diesel bought, including days with no entry.' },
-      { icon: 'wallet', title: 'Diesel cost', text: 'The average rate from your purchases shows roughly what the diesel used in 30 days cost.' },
-      { icon: 'gauge', title: 'Meter readings alongside', text: 'Opening and closing KM or hour meter of every machine are kept too, so diesel and running hours can be seen together.' },
-    ],
-    stepsTitle: 'Diesel tracking in four steps',
-    steps: [
-      { title: 'Buy', text: 'Each diesel tanker or barrel is entered as a purchase, with litres and rate.' },
-      { title: 'Give', text: 'Every time diesel is given, the litres are entered against the DG set, a vehicle or the plant.' },
-      { title: 'Check stock', text: 'Diesel left in stock is compared with the drum or tank whenever you want.' },
-      { title: 'Review', text: 'The diesel report shows usage day-wise, for the DG set and vehicle-wise.' },
-    ],
-    faq: [
-      { question: 'What is crusher plant diesel consumption tracking software?', answer: 'It is software that records every litre of diesel bought and given out at a crusher plant, against the DG set, each vehicle or the plant, so the owner knows the diesel in stock, who used it and what it cost.' },
-      { question: 'Can I see diesel used by each vehicle?', answer: 'Yes. The diesel report lists every vehicle with its diesel today, in 7 days, 30 days and lifetime, and each vehicle opens to its date-wise fills.' },
-      { question: 'Does it track the DG set separately?', answer: 'Yes. Diesel to the DG set is recorded on its own and has its own date-wise report.' },
-      { question: 'Does it work out mileage like km per litre?', answer: 'The software keeps both the diesel given to each machine and its KM or hour meter readings. An automatic km per litre or litres per hour figure is not shown yet.' },
-      { question: 'What does it cost?', answer: 'Plans start at Rs 9,999 per year, with a free demo first.' },
-    ],
-    related: ['crusher-plant-vehicle-mileage-tracking-software', 'crusher-plant-expense-tracking-software', 'crusher-machine-production-tracking-software'],
-  },
+  // {
+  //   slug: 'crusher-plant-diesel-consumption-tracking-software',
+  //   navLabel: 'Diesel Consumption Tracking',
+  //   seoTitle: 'Crusher Plant Diesel Consumption Tracking Software',
+  //   description:
+  //     'Track diesel at your crusher plant: diesel bought, diesel given to the DG set and each vehicle, diesel left in stock and its cost, day by day. Made for Indian stone crushers.',
+  //   keywords: [
+  //     'crusher plant diesel consumption tracking software',
+  //     'diesel consumption tracking software',
+  //     'crusher diesel management',
+  //     'DG set diesel consumption',
+  //     'diesel stock register software',
+  //     'vehicle diesel tracking crusher',
+  //   ],
+  //   eyebrow: 'Diesel In, Diesel Out',
+  //   h1: 'Crusher Plant Diesel Consumption Tracking Software',
+  //   intro:
+  //     'Diesel is one of the biggest bills at a crusher plant. It comes in by tanker or barrel and goes out to the DG set, loaders, JCBs, dumpers and tractors, often from one drum with one register. CrusherBook keeps every litre bought and every litre given in one place, so you always know how much diesel is left, where it went today and what the plant is spending on it.',
+  //   painTitle: 'Where diesel goes missing',
+  //   painPoints: [
+  //     {
+  //       title: 'One register for many machines',
+  //       text: 'Litres are written in a notebook at the drum, and adding them up machine by machine at month end never happens.',
+  //     },
+  //     {
+  //       title: 'Stock that does not match',
+  //       text: 'Diesel bought minus diesel given should equal what is in the drum. Without a running stock, the difference is never noticed.',
+  //     },
+  //     {
+  //       title: 'DG diesel nobody checks',
+  //       text: 'The DG set burns the most diesel on power-cut days, but its fills are mixed in with the vehicles and never totalled on their own.',
+  //     },
+  //   ],
+  //   featuresTitle: 'How CrusherBook tracks diesel',
+  //   features: [
+  //     { icon: 'fuel', title: 'Diesel stock, always current', text: 'Diesel bought through Purchase adds to stock and every litre given takes it out, so the diesel in hand is always shown.' },
+  //     { icon: 'factory', title: 'DG set diesel', text: 'Diesel to the DG set is recorded on its own, with today, 7 days, 30 days and lifetime totals.' },
+  //     { icon: 'truck', title: 'Vehicle-wise diesel', text: 'Every loader, JCB, dumper and tractor has its own diesel total and fill history, the most used first.' },
+  //     { icon: 'chart', title: 'Day-wise report', text: 'Each day shows diesel to the DG set, vehicles and the plant, and diesel bought, including days with no entry.' },
+  //     { icon: 'wallet', title: 'Diesel cost', text: 'The average rate from your purchases shows roughly what the diesel used in 30 days cost.' },
+  //     { icon: 'gauge', title: 'Meter readings alongside', text: 'Opening and closing KM or hour meter of every machine are kept too, so diesel and running hours can be seen together.' },
+  //   ],
+  //   stepsTitle: 'Diesel tracking in four steps',
+  //   steps: [
+  //     { title: 'Buy', text: 'Each diesel tanker or barrel is entered as a purchase, with litres and rate.' },
+  //     { title: 'Give', text: 'Every time diesel is given, the litres are entered against the DG set, a vehicle or the plant.' },
+  //     { title: 'Check stock', text: 'Diesel left in stock is compared with the drum or tank whenever you want.' },
+  //     { title: 'Review', text: 'The diesel report shows usage day-wise, for the DG set and vehicle-wise.' },
+  //   ],
+  //   faq: [
+  //     { question: 'What is crusher plant diesel consumption tracking software?', answer: 'It is software that records every litre of diesel bought and given out at a crusher plant, against the DG set, each vehicle or the plant, so the owner knows the diesel in stock, who used it and what it cost.' },
+  //     { question: 'Can I see diesel used by each vehicle?', answer: 'Yes. The diesel report lists every vehicle with its diesel today, in 7 days, 30 days and lifetime, and each vehicle opens to its date-wise fills.' },
+  //     { question: 'Does it track the DG set separately?', answer: 'Yes. Diesel to the DG set is recorded on its own and has its own date-wise report.' },
+  //     { question: 'Does it work out mileage like km per litre?', answer: 'The software keeps both the diesel given to each machine and its KM or hour meter readings. An automatic km per litre or litres per hour figure is not shown yet.' },
+  //     { question: 'What does it cost?', answer: 'Plans start at Rs 9,999 per year, with a free demo first.' },
+  //   ],
+  //   related: ['crusher-plant-vehicle-mileage-tracking-software', 'crusher-plant-expense-tracking-software', 'crusher-machine-production-tracking-software'],
+  // },
   {
     slug: 'stone-crusher-plant-management-software',
     navLabel: 'Crusher Plant Management Software',
@@ -1099,64 +1101,64 @@ export const landingPages = [
     ],
     related: ['crusher-plant-vehicle-mileage-tracking-software', 'crusher-plant-diesel-consumption-tracking-software', 'stone-crusher-plant-management-software'],
   },
-  {
-    slug: 'crusher-plant-payroll-software',
-    navLabel: 'Payroll Software',
-    seoTitle: 'Crusher Plant Payroll Software | Attendance & Salary',
-    description:
-      'Payroll for your crusher plant: daily attendance, monthly salary and daily wage staff, advances, salary sheet and payments in cash, bank or UPI. Made for Indian stone crushers.',
-    keywords: [
-      'crusher plant payroll software',
-      'stone crusher payroll software',
-      'crusher labour attendance app',
-      'crusher staff salary software',
-      'daily wage payroll for crusher',
-      'crusher worker advance register',
-    ],
-    eyebrow: 'Attendance, Salary & Advances',
-    h1: 'Crusher Plant Payroll Software',
-    intro:
-      'A crusher plant pays two kinds of people: monthly staff like the supervisor, munshi and machine operators, and daily wage workers like loaders, helpers and drivers. Attendance changes every day, advances are given in between, and at month end everyone wants their exact balance. CrusherBook keeps attendance, salary, advances and payments for every worker together, so the salary sheet is ready the moment the month ends.',
-    painTitle: 'Why crusher payroll goes wrong',
-    painPoints: [
-      {
-        title: 'Attendance on loose paper',
-        text: 'Present and absent marks are kept in a register or on a wall sheet, and half days are remembered differently by everyone.',
-      },
-      {
-        title: 'Advances forgotten at month end',
-        text: 'Cash advances given in the middle of the month are not written down, so they are not taken out of the salary.',
-      },
-      {
-        title: 'Two kinds of pay, one calculator',
-        text: 'Monthly salary and daily wages are worked out by hand for each worker, and mistakes lead to arguments on pay day.',
-      },
-    ],
-    featuresTitle: 'Payroll features for a crusher plant',
-    features: [
-      { icon: 'users', title: 'Every worker in one list', text: 'Add each worker with role (supervisor, munshi, operator, JCB operator, driver, loader, helper, guard), mobile and joining date.' },
-      { icon: 'wallet', title: 'Monthly salary or daily wage', text: 'Set a monthly salary or a daily wage for each worker; both are worked out correctly from attendance.' },
-      { icon: 'book', title: 'Daily attendance', text: 'Mark each worker present, half day or absent, or mark everyone present in one tap and change only the few who were off.' },
-      { icon: 'receipt', title: 'Advances', text: 'Record every advance with its date; it is taken out of that month\'s salary automatically.' },
-      { icon: 'chart', title: 'Monthly salary sheet', text: 'Days worked, salary earned, advance, paid and balance for each worker, month by month.' },
-      { icon: 'landmark', title: 'Pay by cash, bank or UPI', text: 'Record each salary payment with how it was paid, and see the payment history of every worker.' },
-    ],
-    stepsTitle: 'Payroll in four steps',
-    steps: [
-      { title: 'Add workers', text: 'Add your staff and labour once, with monthly salary or daily wage.' },
-      { title: 'Mark attendance', text: 'The supervisor marks attendance every day from the phone.' },
-      { title: 'Give advances', text: 'Advances are recorded the day they are given.' },
-      { title: 'Pay salary', text: 'At month end the salary sheet shows each balance; pay and record it.' },
-    ],
-    faq: [
-      { question: 'What is crusher plant payroll software?', answer: 'It is software that keeps attendance, salary, advances and payments for the staff and labour of a crusher plant, and works out each worker\'s salary for the month from the days they worked.' },
-      { question: 'Can it handle both monthly staff and daily wage labour?', answer: 'Yes. Monthly staff earn their salary for the days worked in the month, and daily wage workers earn their rate for each day worked. Half days count as half.' },
-      { question: 'How are advances handled?', answer: 'Record the advance when it is given. It is deducted from that month\'s salary, so the balance shown is what is actually still to be paid.' },
-      { question: 'Can the supervisor mark attendance on the phone?', answer: 'Yes. Attendance can be marked from any phone, with one tap to mark everyone present.' },
-      { question: 'What does it cost?', answer: 'Payroll is part of CrusherBook. Plans start at Rs 9,999 per year, with a free demo first.' },
-    ],
-    related: ['crusher-plant-expense-tracking-software', 'stone-crusher-plant-management-software', 'stone-crusher-accounting-software'],
-  },
+  // {
+  //   slug: 'crusher-plant-payroll-software',
+  //   navLabel: 'Payroll Software',
+  //   seoTitle: 'Crusher Plant Payroll Software | Attendance & Salary',
+  //   description:
+  //     'Payroll for your crusher plant: daily attendance, monthly salary and daily wage staff, advances, salary sheet and payments in cash, bank or UPI. Made for Indian stone crushers.',
+  //   keywords: [
+  //     'crusher plant payroll software',
+  //     'stone crusher payroll software',
+  //     'crusher labour attendance app',
+  //     'crusher staff salary software',
+  //     'daily wage payroll for crusher',
+  //     'crusher worker advance register',
+  //   ],
+  //   eyebrow: 'Attendance, Salary & Advances',
+  //   h1: 'Crusher Plant Payroll Software',
+  //   intro:
+  //     'A crusher plant pays two kinds of people: monthly staff like the supervisor, munshi and machine operators, and daily wage workers like loaders, helpers and drivers. Attendance changes every day, advances are given in between, and at month end everyone wants their exact balance. CrusherBook keeps attendance, salary, advances and payments for every worker together, so the salary sheet is ready the moment the month ends.',
+  //   painTitle: 'Why crusher payroll goes wrong',
+  //   painPoints: [
+  //     {
+  //       title: 'Attendance on loose paper',
+  //       text: 'Present and absent marks are kept in a register or on a wall sheet, and half days are remembered differently by everyone.',
+  //     },
+  //     {
+  //       title: 'Advances forgotten at month end',
+  //       text: 'Cash advances given in the middle of the month are not written down, so they are not taken out of the salary.',
+  //     },
+  //     {
+  //       title: 'Two kinds of pay, one calculator',
+  //       text: 'Monthly salary and daily wages are worked out by hand for each worker, and mistakes lead to arguments on pay day.',
+  //     },
+  //   ],
+  //   featuresTitle: 'Payroll features for a crusher plant',
+  //   features: [
+  //     { icon: 'users', title: 'Every worker in one list', text: 'Add each worker with role (supervisor, munshi, operator, JCB operator, driver, loader, helper, guard), mobile and joining date.' },
+  //     { icon: 'wallet', title: 'Monthly salary or daily wage', text: 'Set a monthly salary or a daily wage for each worker; both are worked out correctly from attendance.' },
+  //     { icon: 'book', title: 'Daily attendance', text: 'Mark each worker present, half day or absent, or mark everyone present in one tap and change only the few who were off.' },
+  //     { icon: 'receipt', title: 'Advances', text: 'Record every advance with its date; it is taken out of that month\'s salary automatically.' },
+  //     { icon: 'chart', title: 'Monthly salary sheet', text: 'Days worked, salary earned, advance, paid and balance for each worker, month by month.' },
+  //     { icon: 'landmark', title: 'Pay by cash, bank or UPI', text: 'Record each salary payment with how it was paid, and see the payment history of every worker.' },
+  //   ],
+  //   stepsTitle: 'Payroll in four steps',
+  //   steps: [
+  //     { title: 'Add workers', text: 'Add your staff and labour once, with monthly salary or daily wage.' },
+  //     { title: 'Mark attendance', text: 'The supervisor marks attendance every day from the phone.' },
+  //     { title: 'Give advances', text: 'Advances are recorded the day they are given.' },
+  //     { title: 'Pay salary', text: 'At month end the salary sheet shows each balance; pay and record it.' },
+  //   ],
+  //   faq: [
+  //     { question: 'What is crusher plant payroll software?', answer: 'It is software that keeps attendance, salary, advances and payments for the staff and labour of a crusher plant, and works out each worker\'s salary for the month from the days they worked.' },
+  //     { question: 'Can it handle both monthly staff and daily wage labour?', answer: 'Yes. Monthly staff earn their salary for the days worked in the month, and daily wage workers earn their rate for each day worked. Half days count as half.' },
+  //     { question: 'How are advances handled?', answer: 'Record the advance when it is given. It is deducted from that month\'s salary, so the balance shown is what is actually still to be paid.' },
+  //     { question: 'Can the supervisor mark attendance on the phone?', answer: 'Yes. Attendance can be marked from any phone, with one tap to mark everyone present.' },
+  //     { question: 'What does it cost?', answer: 'Payroll is part of CrusherBook. Plans start at Rs 9,999 per year, with a free demo first.' },
+  //   ],
+  //   related: ['crusher-plant-expense-tracking-software', 'stone-crusher-plant-management-software', 'stone-crusher-accounting-software'],
+  // },
   {
     slug: 'stone-crusher-boulder-production-tracking-software',
     navLabel: 'Boulder Tracking Software',
