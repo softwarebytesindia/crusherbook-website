@@ -295,6 +295,7 @@ const JsonLd = ({ data }) => (
 );
 
 
+
 const faqSchemaJson = `
 {
   "@context": "https://schema.org",
@@ -383,6 +384,7 @@ const faqSchemaJson = `
   ]
 }
 `;
+
 
 
 /* ------------------------------------------------------------------ */
@@ -497,7 +499,9 @@ const CrusherBillingSoftware = () => {
         schema={breadcrumbSchema}
       />
       {/* FAQ structured data, rendered directly so it does not depend on the Seo component */}
-      <JsonLd data={buildFaqSchema(faqItems)} />
+      <script type="application/ld+json">
+              {faqSchemaJson}
+      </script>
 
 
       {/* Hero */}

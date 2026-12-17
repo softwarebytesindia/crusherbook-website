@@ -305,47 +305,88 @@ const benefits = [
 ];
 
 const faqItems = [
-  {
-    question: 'What is weighbridge software?',
-    answer: "Weighbridge software records a vehicle's gross and tare weight at the weighbridge (dharam kanta), calculates the net weight, prints the slip and links the data to billing and stock. CrusherBook goes further for crusher plants by also updating the party ledger, so one weighment drives the whole record.",
-  },
-  {
-    question: 'What is dharam kanta software?',
-    answer: "Dharam kanta software is the common Indian name for weighbridge software. It records truck weights, prints weighment slips and generates bills. CrusherBook's version is built specifically for crusher plants, so it handles boulder, gitti and dust, per ton and per CFT billing, and the party khata as well.",
-  },
-  {
-    question: 'What is the price of weighbridge software in India?',
-    answer: 'CrusherBook starts at Rs 9,999 per year, with plans up to Rs 13,999 per year, and prices vary by features and logins. Weighbridge integration is on the Enterprise plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes.',
-  },
-  {
-    question: 'Can weighbridge software generate a GST invoice?',
-    answer: 'Yes. CrusherBook creates a GST invoice directly from the weighment, so you do not enter the weight a second time. It also supports credit and debit notes, tracks input and output GST, and exports GST-ready reports.',
-  },
-  {
-    question: 'How does weighbridge slip software work?',
-    answer: 'It takes the weight, saves the vehicle, party and material details, and creates the slip. The data then flows into billing, stock and the party ledger automatically. In CrusherBook, you can enter weights, read them from a slip photo (Advanced) or receive them from the weighbridge (Enterprise).',
-  },
-  {
-    question: 'Does it work with my existing weighbridge indicator?',
-    answer: "Possibly. Most weighbridge software works with indicators that send data through RS232 or USB, but compatibility depends on the brand and model. On the Enterprise plan, CrusherBook connects directly to the weighbridge. Send us your indicator's model and we will confirm before you buy.",
-  },
-  {
-    question: 'Can I bill per ton and per CFT?',
-    answer: 'Yes. CrusherBook supports both per ton and per CFT billing, so you can bill the same material by weight or by volume. Rates are set party by party and material by material, which removes manual calculation and rate mistakes at the gate.',
-  },
-  {
-    question: 'How do I prevent weighbridge fraud and tampering?',
-    answer: "Use software with separate employee logins, role-based permissions and daily reports, so you control who can enter or view records and can check each day's weighments against the report. CrusherBook gives each employee their own login with permissions you control, and the Enterprise plan adds custom user roles.",
-  },
-  {
-    question: 'Can I send weighbridge slips on WhatsApp?',
-    answer: 'You can send bills, transaction updates and payment reminders to parties on WhatsApp, automatically on the Advanced plan. Pending balance notifications go out the same way, which saves printing and speeds up payments.',
-  },
-  {
-    question: 'Do I need internet to run weighbridge software?',
-    answer: 'No, you can keep working without internet. The CrusherBook mobile app supports sales entry, slip upload and daily reports offline, and your entries sync once you are back online. Plants with poor connectivity can also choose our standalone Offline Variant, a one-time lifetime plan with no recurring subscription.',
-  },
-];
+    {
+      "@type": "Question",
+      "name": "What is weighbridge software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Weighbridge software records a vehicle's gross and tare weight at the weighbridge (dharam kanta), calculates the net weight, prints the slip and links the data to billing and stock. CrusherBook goes further for crusher plants by also updating the party ledger, so one weighment drives the whole record."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is dharam kanta software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dharam kanta software is the common Indian name for weighbridge software. It records truck weights, prints weighment slips and generates bills. CrusherBook's version is built specifically for crusher plants, so it handles boulder, gitti and dust, per ton and per CFT billing, and the party khata as well."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the price of weighbridge software in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CrusherBook starts at Rs 9,999 per year, with plans up to Rs 13,999 per year, and prices vary by features and logins. Weighbridge integration is on the Enterprise plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can weighbridge software generate a GST invoice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. CrusherBook creates a GST invoice directly from the weighment, so you do not enter the weight a second time. It also supports credit and debit notes, tracks input and output GST, and exports GST-ready reports."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does weighbridge slip software work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It takes the weight, saves the vehicle, party and material details, and creates the slip. The data then flows into billing, stock and the party ledger automatically. In CrusherBook, you can enter weights, read them from a slip photo (Advanced) or receive them from the weighbridge (Enterprise)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work with my existing weighbridge indicator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Possibly. Most weighbridge software works with indicators that send data through RS232 or USB, but compatibility depends on the brand and model. On the Enterprise plan, CrusherBook connects directly to the weighbridge. Send us your indicator's model and we will confirm before you buy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I bill per ton and per CFT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. CrusherBook supports both per ton and per CFT billing, so you can bill the same material by weight or by volume. Rates are set party by party and material by material, which removes manual calculation and rate mistakes at the gate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I prevent weighbridge fraud and tampering?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use software with separate employee logins, role-based permissions and daily reports, so you control who can enter or view records and can check each day's weighments against the report. CrusherBook gives each employee their own login with permissions you control, and the Enterprise plan adds custom user roles."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I send weighbridge slips on WhatsApp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can send bills, transaction updates and payment reminders to parties on WhatsApp, automatically on the Advanced plan. Pending balance notifications go out the same way, which saves printing and speeds up payments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need internet to run weighbridge software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, you can keep working without internet. The CrusherBook mobile app supports sales entry, slip upload and daily reports offline, and your entries sync once you are back online. Plants with poor connectivity can also choose our standalone Offline Variant, a one-time lifetime plan with no recurring subscription."
+      }
+    }
+  ]
+  ;
 
 /* ------------------------------------------------------------------ */
 /* Structured data                                                     */

@@ -310,6 +310,7 @@ const breadcrumbSchema = {
 };
 
 
+
 const faqSchemaJson = `
 {
   "@context": "https://schema.org",
@@ -400,6 +401,7 @@ const faqSchemaJson = `
 `;
 
 
+
 // Renders structured data as a JSON-LD script tag. "<" is escaped so the JSON can never close the script tag early.
 const JsonLd = ({ data }) => (
   <script
@@ -479,10 +481,9 @@ const StoneCrusherManagementSoftware = () => {
         ]}
         schema={breadcrumbSchema}
       />
-<script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{ __html: faqSchemaJson }}
-/>
+<script type="application/ld+json">
+  {faqSchemaJson}
+</script>
       {/* Hero */}
       <section className="bg-gradient-to-b from-brand-navy via-brand-navy to-brand-navy/95 px-4 py-10 sm:py-12 lg:py-16 text-white">
         <div className={container}>

@@ -31,6 +31,9 @@ import Seo from '../components/Seo';
 /* Constants                                                           */
 /* ------------------------------------------------------------------ */
 
+
+
+
 const WHATSAPP_NUMBER = '916264682508';
 const WHATSAPP_TRIAL_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=Hello%20Crusherbook%2C%20I%20want%20to%20start%20the%20free%20trial.`;
 const WHATSAPP_CHAT_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=Hello%20Crusherbook%2C%20I%20want%20a%20demo%20for%20crusher%20accounting%20software.`;
@@ -262,18 +265,96 @@ const faqItems = [
 /* Structured data                                                     */
 /* ------------------------------------------------------------------ */
 
-const buildFaqSchema = (items) => ({
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: items.map((item) => ({
-    '@type': 'Question',
-    name: item.question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: item.answer,
+
+const faqSchemaJson = `
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is stone crusher accounting software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stone crusher accounting software is accounting built for crusher plants. It records sales, payments, party dues, expenses and GST, and links them to weighbridge and stock data so your accounts stay accurate without double entry. CrusherBook does this in English and Hindi, on any device, from Rs 9,999 per year."
+      }
     },
-  })),
-});
+    {
+      "@type": "Question",
+      "name": "What is crusher party ledger software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Crusher party ledger software keeps a running account for each customer or supplier, with bills, payments and the outstanding balance. CrusherBook shows each party's balance, payment history and credit limit in one ledger, and sends pending balance reminders on WhatsApp on the Advanced plan, so collections stop depending on memory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the price of stone crusher accounting software in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CrusherBook costs from Rs 9,999 per year, with three plans going up to Rs 13,999 per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee and includes phone and WhatsApp support on every plan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does crusher accounting software support GST?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. CrusherBook creates GST-compliant invoices, credit notes and debit notes with the right tax slabs, tracks input and output GST, and exports GST-ready reports in Excel for your accountant. The invoice comes straight from the weighbridge entry, so there is no retyping and no wrong tax slab on any bill."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Tally enough for a stone crusher plant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Tally covers accounts but not weighbridge slips, vehicle-wise sales or crusher stock by product. Many plants run CrusherBook for daily operations and use Excel export (Advanced) to give their accountant the figures for final accounts. That way nobody enters the same trip twice, and nothing is lost in between."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I track outstanding payments from parties?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a party ledger that updates with every bill and receipt. CrusherBook shows each party's running balance, payment history and credit limit, and lets you send pending balance reminders on WhatsApp (Advanced), so you know exactly who to chase first every single day and who has already paid in full."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I track plant expenses like diesel and labour?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can record diesel, labour, blasting, repair and other daily expenses and see how each one affects your profit. CrusherBook also tracks diesel consumption and mining royalty on every dispatch, so you can see exactly where your margin goes while there is still time to fix it, not after."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I manage accounts for multiple crusher plants?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Enterprise plan lets you manage several plants from one login and see stock, sales, expenses and profit for each plant, separately or together. Each plant's data stays separate, and one dashboard shows the whole group, so owners compare their sites without calling every manager for numbers each evening."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can accounts connect with billing and the weighbridge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. In CrusherBook, a weighment creates the sales slip, you generate the GST invoice from it, and the invoice posts to the party ledger and stock automatically. On the Enterprise plan, weights flow from the weighbridge itself, so nobody keys anything in at the gate, and nothing is typed twice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can my accountant access the data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can give your accountant a separate login with limited permissions on plans with multiple logins, and export reports in Excel on the Advanced plan for filing and audits. Enterprise adds custom user roles, so you decide exactly what they can see and what stays completely private to you."
+      }
+    }
+  ]
+}
+`;
+
 
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
@@ -389,8 +470,10 @@ const StoneCrusherAccountingSoftware = () => {
         ]}
         schema={breadcrumbSchema}
       />
-      {/* FAQ structured data, rendered directly so it does not depend on the Seo component */}
-      <JsonLd data={buildFaqSchema(faqItems)} />
+     
+<script type="application/ld+json">
+  {faqSchemaJson}
+</script>
 
       {/* Hero (light style, same as the quarry page) */}
       <section className="bg-gradient-to-b from-orange-50/70 via-white to-white px-4 py-10 sm:py-12 lg:py-16">

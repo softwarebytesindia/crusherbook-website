@@ -1,12 +1,15 @@
 
 RewriteEngine On
 
-# Force HTTPS + WWW
+# 1. Redirect /index and /index/ to homepage
+RewriteRule ^index/?$ https://www.crusherbook.com/ [R=301,L,NC]
+
+# 2. Force HTTPS + WWW (single canonical URL)
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} !^www\.crusherbook\.com$ [NC]
-RewriteRule ^ https://www.crusherbook.com%{REQUEST_URI} [R=301,L]
+RewriteRule ^(.*)$ https://www.crusherbook.com/$1 [R=301,L,NE]
 
-# React SPA Routing
+# 3. React SPA Routing
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ index.html [L]

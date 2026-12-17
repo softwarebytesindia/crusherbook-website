@@ -264,6 +264,7 @@ const softwareAppSchema = {
 };
 
 
+
 const faqSchemaJson = `
 {
   "@context": "https://schema.org",
@@ -368,6 +369,7 @@ const faqSchemaJson = `
   ]
 }
 `;
+
 
 
 const buildFaqSchema = (items) => ({
