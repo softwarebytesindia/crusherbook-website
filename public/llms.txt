@@ -2,16 +2,16 @@
 
 > CrusherBook is stone crusher management software for Indian crusher plants and quarries. It brings weighbridge slips (kanta parchi), billing, stock, party ledger (khata), diesel, expenses, payroll and daily profit and loss into one cloud-based software. It works on mobile and computer, and is available in English and Hindi.
 
-CrusherBook replaces the slip book, the munshi register and Excel sheets. It has been serving crusher plants for 3+ years and is built around how crushing actually works: boulder in, gitti out, per ton and per cft (cubic feet) billing, party-wise credit (udhari) and daily profit. Owners can see stock, dues and profit from their phone at any time.
+CrusherBook replaces the slip book, the munshi register and Excel sheets. It is built around how crushing actually works: boulder in, gitti out, per ton and per cft (cubic feet) billing, party-wise credit (udhari) and daily profit. Owners can see stock, dues and profit from their phone at any time.
 
 ## Key facts
 
-- Product type: Stone crusher management software (crusher plant management system, crusher billing software, weighbridge software, stone crusher ERP without heavy setup)
+- Product type: Stone crusher management software (crusher plant management system, crusher billing software, weighbridge software, stone crusher ERP)
 - Country and market: India
 - Languages: English and Hindi
 - Platforms: Mobile app and web (computer)
 - Pricing: Yearly plans from Rs 9,999 per year, listed openly, no hidden setup fee
-- Free trial: 14 days; the team sets up the plant and the customer tests it on their own slips
+- Free demo and free trial: Free demo available; 14-day free trial where the team sets up the plant and the customer tests it on their own slips
 - Data migration: The team helps with opening balances for parties and stock, and can import data from Excel and Tally
 - Security: Secure cloud-based software with several layers of security
 
@@ -21,7 +21,7 @@ CrusherBook replaces the slip book, the munshi register and Excel sheets. It has
 - AI slip entry (Advanced plan): Photograph the weighbridge slip and AI reads date, vehicle number, gross weight and tare weight for the user to check and save
 - Weighbridge integration (Enterprise plan): Weights flow directly from the weighbridge (dharam kanta) into the slip
 - Billing and accounts: Per ton and per cft billing at each party's rate, GST invoices, credit and debit notes, Dr/Cr party ledger with outstanding balances and payment history
-- WhatsApp: Automatic WhatsApp bills and payment reminders to parties (Advanced plan)
+- WhatsApp (Advanced plan): Automatic WhatsApp bills and payment reminders to parties
 - Stock and production: Real-time stock of boulders, gitti (aggregate), dust and sand; production reports and quarry tracking
 - Plant costs: Diesel consumption, machine hours and meter readings, own and hired trucks, daily expenses, payroll and attendance
 - Reports: Automatic daily P&L, monthly reports, party-wise, material-wise and vehicle-wise sales reports
@@ -44,7 +44,15 @@ CrusherBook replaces the slip book, the munshi register and Excel sheets. It has
 ## Pages
 
 - [CrusherBook Home Page](https://crusherbook.com/): Product overview, features, comparison with registers, Excel and generic accounting software, pricing, and FAQs
-- [Sitemap](https://crusherbook.com/sitemap.xml): Full list of site pages
+- [Stone Crusher Management Software](https://crusherbook.com/stone-crusher-management-software): Complete crusher plant management in one software
+- [Crusher Weighbridge Software](https://crusherbook.com/crusher-weighbridge-software): Weighbridge slips, gross/tare/net weight, AI slip entry and weighbridge integration
+- [Crusher Billing Software](https://crusherbook.com/crusher-billing-software): Per ton and per cft billing, GST invoices, party ledger
+- [Stone Crusher Accounting Software](https://crusherbook.com/stone-crusher-accounting-software): Party-wise khata, expenses, daily profit and loss
+- [Crusher Plant Diesel Consumption Tracking Software](https://crusherbook.com/crusher-plant-diesel-consumption-tracking-software): Diesel, machine hours and meter reading tracking
+- [Crusher Plant Production Tracking Software](https://crusherbook.com/crusher-plant-production-tracking-software): Boulder, gitti, dust and sand stock and production reports
+- [Vehicle Maintenance Reminder App for Crusher Plant](https://crusherbook.com/vehicle-maintenance-reminder-app-for-crusher-plant): Service reminders for own and hired trucks and machines
+- [Crusher Plant Payroll Software](https://crusherbook.com/crusher-plant-payroll-software): Employee attendance and payroll
+- [Quarry Management Software](https://crusherbook.com/quarry-management-software): Quarry plus crusher operations, boulder supply and dispatch
 
 ## Frequently asked questions
 
@@ -53,9 +61,13 @@ CrusherBook replaces the slip book, the munshi register and Excel sheets. It has
 - Can it manage more than one plant? Yes, on the Enterprise plan.
 - Does it send WhatsApp bills and reminders? Yes, automatically on the Advanced plan.
 - Is it available in Hindi? Yes, in Hindi and English.
-- Is there a free trial? Yes, 14 days.
+- Is there a free demo or free trial? Yes, a free demo is available, and there is a 14-day free trial.
 
 ## Contact
 
 - Website: https://crusherbook.com/
 - WhatsApp: Available through the "Talk to Us on WhatsApp" and "Chat on WhatsApp" buttons on the website
+
+## Optional
+
+- [Sitemap](https://crusherbook.com/sitemap.xml): Full list of site pages

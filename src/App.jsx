@@ -19,10 +19,10 @@ import CrusherPayrollSoftware from './pages/CrusherPayrollSoftware';
 import QuarryManagementSoftware from './pages/QuarryManagementSoftware';
 import VehicleMaintenanceReminderApp from './pages/VehicleMaintenanceReminderApp';
 
-
-
-
-
+import PrivacyPolicy from "./pages/legal/PrivacyPolicy";
+import TermsAndConditions from "./pages/legal/TermsAndConditions";
+import RefundCancellationPolicy from "./pages/legal/RefundCancellationPolicy";
+import Software from './pages/Software';
 function App() {
   return (
     <div className="min-h-screen flex flex-col font-sans bg-gray-50">
@@ -42,6 +42,11 @@ function App() {
           <Route path="/vehicle-maintenance-reminder-app-for-crusher-plant" element={<VehicleMaintenanceReminderApp />} />
           <Route path="/crusher-plant-payroll-software" element={<CrusherPayrollSoftware />} />
           <Route path="/quarry-management-software" element={<QuarryManagementSoftware />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
+          <Route path="/refund-cancellation-policy" element={<RefundCancellationPolicy />} />
+          <Route path="/crusher-plant-diesel-consumption-tracking-software" element={<CrusherProductionTrackingSoftware />} />
+          <Route path="/software" element={<Software />} />
           <Route path="/crusher-plant-production-tracking-software" element={<CrusherProductionTrackingSoftware />} />
           {landingPages.map(({ slug }) => (
             <Route key={slug} path={`/${slug}`} element={<KeywordLanding key={slug} slug={slug} />} />
