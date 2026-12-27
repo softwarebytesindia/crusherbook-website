@@ -39,7 +39,7 @@ const WHATSAPP_CHAT_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=Hello%20Crusher
 const PAGE_PATH = '/crusher-billing-software';
 const PAGE_TITLE = 'Crusher Billing Software India | GST Invoice & Challan';
 const PAGE_DESCRIPTION =
-  'Stone crusher billing software in India: GST invoices, challans, per ton/CFT rates, party ledger & WhatsApp bills. From Rs 9,999/yr. Free demo.';
+  'Stone crusher billing software in India: GST invoices, challans, per ton/CFT rates, party ledger & WhatsApp bills. From Rs 19,999/yr + GST. Free demo.';
 
 /* ------------------------------------------------------------------ */
 /* Content                                                             */
@@ -134,21 +134,15 @@ const featureItems = [
 
 const plans = [
   {
-    name: 'Basic',
-    price: 'Rs 9,999 per year',
-    logins: '1',
-    features: 'Sales and boulder slips, party ledger, expenses, stock',
-  },
-  {
     name: 'Advanced',
-    price: 'Rs 11,999 per year',
+    price: 'Rs 19,999 + GST per year',
     logins: '3',
-    features: 'Everything in Basic, plus automatic WhatsApp alerts, AI slip photo entry and Excel export',
+    features: 'Sales and boulder slips, party ledger, expenses, stock, plus automatic WhatsApp alerts, AI slip photo entry and Excel export',
     popular: true,
   },
   {
     name: 'Enterprise',
-    price: 'Rs 13,999 per year',
+    price: 'Rs 24,999 + GST per year',
     logins: '10',
     features: 'Everything in Advanced, plus multi-crusher management and weighbridge integration',
   },
@@ -219,11 +213,11 @@ const problems = [
 const faqItems = [
   {
     question: 'What is crusher billing software?',
-    answer: 'Crusher billing software creates GST invoices for crusher plants, handles per ton and per CFT rates, tracks party dues and updates stock automatically. It replaces handwritten bills and Excel sheets. CrusherBook does this from the weighbridge slip onwards, in English and Hindi, from Rs 9,999 per year.',
+    answer: 'Crusher billing software creates GST invoices for crusher plants, handles per ton and per CFT rates, tracks party dues and updates stock automatically. It replaces handwritten bills and Excel sheets. CrusherBook does this from the weighbridge slip onwards, in English and Hindi, from Rs 19,999 + GST per year.',
   },
   {
     question: 'What is the price of crusher billing software in India?',
-    answer: 'CrusherBook costs from Rs 9,999 per year, with three plans up to Rs 13,999 per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee.',
+    answer: 'CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee.',
   },
   {
     question: 'Does crusher billing software support GST?',
@@ -306,7 +300,7 @@ const faqSchemaJson = `
       "name": "What is crusher billing software?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Crusher billing software creates GST invoices for crusher plants, handles per ton and per CFT rates, tracks party dues and updates stock automatically. It replaces handwritten bills and Excel sheets. CrusherBook does this from the weighbridge slip onwards, in English and Hindi, from Rs 9,999 per year."
+        "text": "Crusher billing software creates GST invoices for crusher plants, handles per ton and per CFT rates, tracks party dues and updates stock automatically. It replaces handwritten bills and Excel sheets. CrusherBook does this from the weighbridge slip onwards, in English and Hindi, from Rs 19,999 + GST per year."
       }
     },
     {
@@ -314,7 +308,7 @@ const faqSchemaJson = `
       "name": "What is the price of crusher billing software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook costs from Rs 9,999 per year, with three plans up to Rs 13,999 per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee."
+        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee."
       }
     },
     {
@@ -523,7 +517,7 @@ const CrusherBillingSoftware = () => {
             <p className="text-sm sm:text-base md:text-lg leading-relaxed text-white/80">
               Every kanta parchi that leaves your gate is either a bill or a loss. We built CrusherBook as stone crusher billing
               software so each weighment becomes a GST invoice, a stock entry and a party khata entry in a few taps. Plans start
-              at Rs 9,999 per year, in English and Hindi, with WhatsApp bills on the Advanced plan.
+              at Rs 19,999 + GST per year, in English and Hindi, with WhatsApp bills on the Advanced plan.
             </p>
             <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
               <a href={WHATSAPP_TRIAL_URL} target="_blank" rel="noreferrer" className={primaryButton}>
@@ -626,7 +620,7 @@ const CrusherBillingSoftware = () => {
             lead="We list our prices openly, with no hidden setup fee."
           />
 
-          <h3 className="text-lg sm:text-xl font-bold text-brand-navy mb-4 text-center">CrusherBook pricing (from Rs 9,999/yr)</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-brand-navy mb-4 text-center">CrusherBook pricing (from Rs 19,999/yr + GST)</h3>
           <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
             <table className="w-full min-w-[640px] text-sm">
               <thead className="bg-brand-navy text-white">

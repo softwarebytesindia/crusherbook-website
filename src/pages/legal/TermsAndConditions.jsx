@@ -2,7 +2,7 @@ import LegalLayout from "./LegalLayout";
 
 const sections = [
   ["Acceptance", "By using crusherbook.com or the CrusherBook software, you agree to these terms and our Privacy Policy. If you use it for a business, you confirm you are authorised to accept them for that business."],
-  ["Our service", "CrusherBook is software for stone crusher plants covering slips, billing, stock, ledgers, expenses and reports. Features and user limits depend on your plan (Basic, Advanced or Enterprise)."],
+  ["Our service", "CrusherBook is software for stone crusher plants covering slips, billing, stock, ledgers, expenses and reports. Features and user limits depend on your plan (Advanced or Enterprise)."],
   ["Your account", "Keep your login details private. You are responsible for activity under your account and your employee logins."],
   ["Subscription and payment", "Plans are billed yearly at the price shown on our Pricing page or agreed with you, plus applicable taxes. Access may be suspended if a renewal is not paid."],
   ["Your responsibilities", [

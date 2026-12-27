@@ -244,7 +244,7 @@ const faqItems = [
   },
   {
     question: 'What is the price of crusher payroll software in India?',
-    answer: 'We offer 3 tiers, starting from ₹9,999 p.a. and rising to ₹11,999 (Advanced) and ₹13,999 (Enterprise). Ask us which plan includes the payroll access and logins your plant needs.',
+    answer: 'We offer 2 plans: Advanced (₹19,999 + GST p.a.) and Enterprise (₹24,999 + GST p.a.). Ask us which plan includes the payroll access and logins your plant needs.',
   },
   {
     question: 'Does payroll connect with crusher accounting?',

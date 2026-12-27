@@ -37,7 +37,7 @@ const WHATSAPP_INDICATOR_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=Hello%20Cr
 const PAGE_PATH = '/crusher-weighbridge-software';
 const PAGE_TITLE = 'Crusher Weighbridge Software India | Dharam Kanta & GST';
 const PAGE_DESCRIPTION =
-  'Weighbridge software for crushers: dharam kanta slips, GST invoice, per ton/CFT billing & WhatsApp alerts. From Rs 9,999/yr. Book a free demo.';
+  'Weighbridge software for crushers: dharam kanta slips, GST invoice, per ton/CFT billing & WhatsApp alerts. From Rs 19,999/yr + GST. Book a free demo.';
 
 /* ------------------------------------------------------------------ */
 /* Content                                                             */
@@ -70,7 +70,7 @@ const faqSchemaJson = `
       "name": "What is the price of weighbridge software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook starts at Rs 9,999 per year, with plans up to Rs 13,999 per year, and prices vary by features and logins. Weighbridge integration is on the Enterprise plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes."
+        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year, and prices vary by features and logins. Weighbridge integration is on the Enterprise plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes."
       }
     },
     {
@@ -223,21 +223,15 @@ const featureItems = [
 
 const plans = [
   {
-    name: 'Basic',
-    price: 'Rs 9,999 per year',
-    logins: '1',
-    features: 'Manual slip entry, sales and boulder slips, party ledger, stock',
-  },
-  {
     name: 'Advanced',
-    price: 'Rs 11,999 per year',
+    price: 'Rs 19,999 + GST per year',
     logins: '3',
-    features: 'Everything in Basic, plus AI slip photo entry, automatic WhatsApp alerts and Excel export',
+    features: 'Slip entry, sales and boulder slips, party ledger and stock, plus AI slip photo entry, automatic WhatsApp alerts and Excel export',
     popular: true,
   },
   {
     name: 'Enterprise',
-    price: 'Rs 13,999 per year',
+    price: 'Rs 24,999 + GST per year',
     logins: '10',
     features: 'Everything in Advanced, plus weighbridge integration and multi-crusher management',
   },
@@ -250,7 +244,7 @@ const pricingSections = [
   },
   {
     title: 'Software cost vs hardware cost (load cells, indicator, printer, PC)',
-    text: 'Software and hardware are two separate costs. The weighbridge itself, including load cells, the indicator, a printer and a PC, is bought separately. Our Rs 9,999 to Rs 13,999 per year covers the software, so ask any vendor exactly what their quote includes.',
+    text: 'Software and hardware are two separate costs. The weighbridge itself, including load cells, the indicator, a printer and a PC, is bought separately. Our Rs 19,999 to Rs 24,999 + GST per year covers the software, so ask any vendor exactly what their quote includes.',
   },
 ];
 
@@ -326,7 +320,7 @@ const faqItems = [
       "name": "What is the price of weighbridge software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook starts at Rs 9,999 per year, with plans up to Rs 13,999 per year, and prices vary by features and logins. Weighbridge integration is on the Enterprise plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes."
+        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year, and prices vary by features and logins. Weighbridge integration is on the Enterprise plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes."
       }
     },
     {
@@ -547,7 +541,7 @@ const CrusherWeighbridgeSoftware = () => {
             <p className="text-sm sm:text-base md:text-lg leading-relaxed text-white/80">
               Every truck leaving your plant passes through the weighbridge, making accurate weight recording essential for your
               business. CrusherBook is crusher weighbridge software that turns each weighment into a slip, a GST invoice, a stock
-              update and a party ledger entry, without entering the same information again. Plans start at Rs 9,999 per year, in
+              update and a party ledger entry, without entering the same information again. Plans start at Rs 19,999 + GST per year, in
               English and Hindi.
             </p>
             <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
@@ -623,7 +617,7 @@ const CrusherWeighbridgeSoftware = () => {
             lead="Our pricing is transparent, with no hidden setup fees."
           />
 
-          <h3 className="text-lg sm:text-xl font-bold text-brand-navy mb-4 text-center">CrusherBook pricing (from Rs 9,999/yr)</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-brand-navy mb-4 text-center">CrusherBook pricing (from Rs 19,999/yr + GST)</h3>
           <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
             <table className="w-full min-w-[640px] text-sm">
               <thead className="bg-brand-navy text-white">

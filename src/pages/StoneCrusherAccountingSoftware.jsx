@@ -42,7 +42,7 @@ const CALL_URL = `tel:+${WHATSAPP_NUMBER}`;
 const PAGE_PATH = '/stone-crusher-accounting-software';
 const PAGE_TITLE = 'Stone Crusher Accounting Software India | CrusherBook';
 const PAGE_DESCRIPTION =
-  'Stone crusher accounting software in India: party ledger, GST billing, payments, outstanding & reports in one system. From Rs 9,999/yr. Free demo.';
+  'Stone crusher accounting software in India: party ledger, GST billing, payments, outstanding & reports in one system. From Rs 19,999/yr + GST. Free demo.';
 
 /* ------------------------------------------------------------------ */
 /* Content                                                             */
@@ -156,21 +156,15 @@ const steps = [
 
 const plans = [
   {
-    name: 'Basic',
-    price: 'Rs 9,999 per year',
-    logins: '1',
-    features: 'Crusher entry, sales and boulder slips, party ledger, expenses and stock, in one place',
-  },
-  {
     name: 'Advanced',
-    price: 'Rs 11,999 per year',
+    price: 'Rs 19,999 + GST per year',
     logins: '3',
-    features: 'Everything in Basic plus automatic WhatsApp alerts, AI slip photo entry and Excel export',
+    features: 'Crusher entry, sales and boulder slips, party ledger, expenses and stock, in one place, plus automatic WhatsApp alerts, AI slip photo entry and Excel export',
     popular: true,
   },
   {
     name: 'Enterprise',
-    price: 'Rs 13,999 per year',
+    price: 'Rs 24,999 + GST per year',
     logins: '10',
     features: 'Everything in Advanced plus multi-crusher management, weighbridge integration, custom user roles and priority support',
   },
@@ -221,7 +215,7 @@ const reports = [
 const faqItems = [
   {
     question: 'What is stone crusher accounting software?',
-    answer: 'Stone crusher accounting software is accounting built for crusher plants. It records sales, payments, party dues, expenses and GST, and links them to weighbridge and stock data so your accounts stay accurate without double entry. CrusherBook does this in English and Hindi, on any device, from Rs 9,999 per year.',
+    answer: 'Stone crusher accounting software is accounting built for crusher plants. It records sales, payments, party dues, expenses and GST, and links them to weighbridge and stock data so your accounts stay accurate without double entry. CrusherBook does this in English and Hindi, on any device, from Rs 19,999 + GST per year.',
   },
   {
     question: 'What is crusher party ledger software?',
@@ -229,7 +223,7 @@ const faqItems = [
   },
   {
     question: 'What is the price of stone crusher accounting software in India?',
-    answer: 'CrusherBook costs from Rs 9,999 per year, with three plans going up to Rs 13,999 per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee and includes phone and WhatsApp support on every plan.',
+    answer: 'CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee and includes phone and WhatsApp support on every plan.',
   },
   {
     question: 'Does crusher accounting software support GST?',
@@ -276,7 +270,7 @@ const faqSchemaJson = `
       "name": "What is stone crusher accounting software?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stone crusher accounting software is accounting built for crusher plants. It records sales, payments, party dues, expenses and GST, and links them to weighbridge and stock data so your accounts stay accurate without double entry. CrusherBook does this in English and Hindi, on any device, from Rs 9,999 per year."
+        "text": "Stone crusher accounting software is accounting built for crusher plants. It records sales, payments, party dues, expenses and GST, and links them to weighbridge and stock data so your accounts stay accurate without double entry. CrusherBook does this in English and Hindi, on any device, from Rs 19,999 + GST per year."
       }
     },
     {
@@ -292,7 +286,7 @@ const faqSchemaJson = `
       "name": "What is the price of stone crusher accounting software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook costs from Rs 9,999 per year, with three plans going up to Rs 13,999 per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee and includes phone and WhatsApp support on every plan."
+        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee and includes phone and WhatsApp support on every plan."
       }
     },
     {
@@ -497,7 +491,7 @@ const StoneCrusherAccountingSoftware = () => {
             <p className={sectionLead}>
               If your accounts only catch up with your weighbridge at month end, you are always looking at old news. We built
               CrusherBook as stone crusher accounting software where every weighment posts to the party khata, stock and daily
-              profit by itself. Plans start at Rs 9,999 per year, in English and Hindi, on mobile and computer.
+              profit by itself. Plans start at Rs 19,999 + GST per year, in English and Hindi, on mobile and computer.
             </p>
             <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
               <a href={WHATSAPP_CHAT_URL} target="_blank" rel="noreferrer" className={primaryButton}>
@@ -510,7 +504,7 @@ const StoneCrusherAccountingSoftware = () => {
               </a>
             </div>
             <p className="mt-4 text-xs sm:text-sm text-brand-slate">
-              Plans from Rs 9,999/year ·{' '}
+              Plans from Rs 19,999/year + GST ·{' '}
               <Link to="/pricing" className="font-medium text-brand-orange hover:underline">See pricing</Link>
             </p>
           </div>
@@ -605,7 +599,7 @@ const StoneCrusherAccountingSoftware = () => {
             lead="We list our prices openly, with no hidden setup fee."
           />
 
-          <h3 className="text-lg sm:text-xl font-bold text-brand-navy mb-4 text-center">CrusherBook Pricing (from Rs 9,999/yr)</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-brand-navy mb-4 text-center">CrusherBook Pricing (from Rs 19,999/yr + GST)</h3>
           <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
             <table className="w-full min-w-[640px] text-sm">
               <thead className="bg-brand-navy text-white">

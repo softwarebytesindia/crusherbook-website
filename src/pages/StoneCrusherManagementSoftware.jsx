@@ -39,7 +39,7 @@ const WHATSAPP_CHAT_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=Hello%20Crusher
 const PAGE_PATH = '/stone-crusher-management-software';
 const PAGE_TITLE = 'Crusher Management Software India: ERP & GST | CrusherBook';
 const PAGE_DESCRIPTION =
-  'Stone crusher management software for India: weighbridge, GST billing, per ton/CFT rates, stock & party ledger. From Rs 9,999/yr. Book a free demo.';
+  'Stone crusher management software for India: weighbridge, GST billing, per ton/CFT rates, stock & party ledger. From Rs 19,999/yr + GST. Book a free demo.';
 
 /* ------------------------------------------------------------------ */
 /* Content                                                             */
@@ -126,23 +126,16 @@ const localItems = [
 
 const plans = [
   {
-    name: 'Basic',
-    price: 'Rs 9,999 per year',
-    logins: '1',
-    plants: 'Single plant',
-    features: 'Crusher entry, sales and boulder slips, party ledger, expenses, stock',
-  },
-  {
     name: 'Advanced',
-    price: 'Rs 11,999 per year',
+    price: 'Rs 19,999 + GST per year',
     logins: '3',
     plants: 'Single plant',
-    features: 'Everything in Basic, plus automatic WhatsApp alerts, AI slip photo entry and Excel export',
+    features: 'Crusher entry, sales and boulder slips, party ledger, expenses, stock, plus automatic WhatsApp alerts, AI slip photo entry and Excel export',
     popular: true,
   },
   {
     name: 'Enterprise',
-    price: 'Rs 13,999 per year',
+    price: 'Rs 24,999 + GST per year',
     logins: '10',
     plants: 'Multiple plants',
     features: 'Everything in Advanced, plus multi-crusher management and weighbridge integration',
@@ -243,11 +236,11 @@ const proofItems = [
 const faqItems = [
   {
     question: 'What is stone crusher management software?',
-    answer: "Stone crusher management software runs a crusher plant's daily operations: weighbridge entries, billing, stock, production, party accounts and reports. It replaces manual registers and Excel, and reduces leakage and billing errors. CrusherBook does all of this in one software, in English and Hindi, from Rs 9,999 per year.",
+    answer: "Stone crusher management software runs a crusher plant's daily operations: weighbridge entries, billing, stock, production, party accounts and reports. It replaces manual registers and Excel, and reduces leakage and billing errors. CrusherBook does all of this in one software, in English and Hindi, from Rs 19,999 + GST per year.",
   },
   {
     question: 'What is the price of stone crusher software in India?',
-    answer: 'CrusherBook costs from Rs 9,999 per year, with three plans going up to Rs 13,999 per year. Prices vary by features, logins and plants. Always check whether setup, training and weighbridge hardware cost extra. CrusherBook has no hidden setup fee.',
+    answer: 'CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Always check whether setup, training and weighbridge hardware cost extra. CrusherBook has no hidden setup fee.',
   },
   {
     question: 'Does crusher software support GST billing?',
@@ -255,7 +248,7 @@ const faqItems = [
   },
   {
     question: 'Can it connect to my weighbridge?',
-    answer: 'Yes. On the Enterprise plan, weights flow from your weighbridge into the slip. On the Advanced plan, you can photograph the slip and AI reads the vehicle number, gross weight and tare weight. The Basic plan uses manual slip entry.',
+    answer: 'Yes. On the Enterprise plan, weights flow from your weighbridge into the slip. On the Advanced plan, you can photograph the slip and AI reads the vehicle number, gross weight and tare weight.',
   },
   {
     question: 'Can I bill per ton and per CFT in the same software?',
@@ -321,7 +314,7 @@ const faqSchemaJson = `
       "name": "What is stone crusher management software?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stone crusher management software runs a crusher plant's daily operations: weighbridge entries, billing, stock, production, party accounts and reports. It replaces manual registers and Excel, and reduces leakage and billing errors. CrusherBook does all of this in one software, in English and Hindi, from Rs 9,999 per year."
+        "text": "Stone crusher management software runs a crusher plant's daily operations: weighbridge entries, billing, stock, production, party accounts and reports. It replaces manual registers and Excel, and reduces leakage and billing errors. CrusherBook does all of this in one software, in English and Hindi, from Rs 19,999 + GST per year."
       }
     },
     {
@@ -329,7 +322,7 @@ const faqSchemaJson = `
       "name": "What is the price of stone crusher software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook costs from Rs 9,999 per year, with three plans going up to Rs 13,999 per year. Prices vary by features, logins and plants. Always check whether setup, training and weighbridge hardware cost extra. CrusherBook has no hidden setup fee."
+        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Always check whether setup, training and weighbridge hardware cost extra. CrusherBook has no hidden setup fee."
       }
     },
     {
@@ -345,7 +338,7 @@ const faqSchemaJson = `
       "name": "Can it connect to my weighbridge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. On the Enterprise plan, weights flow from your weighbridge into the slip. On the Advanced plan, you can photograph the slip and AI reads the vehicle number, gross weight and tare weight. The Basic plan uses manual slip entry."
+        "text": "Yes. On the Enterprise plan, weights flow from your weighbridge into the slip. On the Advanced plan, you can photograph the slip and AI reads the vehicle number, gross weight and tare weight."
       }
     },
     {
@@ -503,7 +496,7 @@ const StoneCrusherManagementSoftware = () => {
             <p className="text-sm sm:text-base md:text-lg leading-relaxed text-white/80">
               Still managing your crusher plant with registers, Excel sheets and manual records? CrusherBook is stone crusher
               management software that connects your weighbridge to billing, stock, party ledger and profit, so every ton that
-              leaves your yard is recorded, billed and collected. Plans start at Rs 9,999 per year, in English and Hindi, on
+              leaves your yard is recorded, billed and collected. Plans start at Rs 19,999 + GST per year, in English and Hindi, on
               mobile and computer.
             </p>
             <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
@@ -599,7 +592,7 @@ const StoneCrusherManagementSoftware = () => {
             <p className={sectionLead}>We list our prices openly, and there is no hidden setup fee.</p>
           </div>
 
-          <h3 className="text-lg sm:text-xl font-bold text-brand-navy mb-4 text-center">CrusherBook plans (starting Rs 9,999/year)</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-brand-navy mb-4 text-center">CrusherBook plans (starting Rs 19,999/year + GST)</h3>
           <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
             <table className="w-full min-w-[720px] text-sm">
               <thead className="bg-brand-navy text-white">
