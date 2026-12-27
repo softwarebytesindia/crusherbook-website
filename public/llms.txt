@@ -19,19 +19,19 @@ CrusherBook replaces the slip book, the munshi register and Excel sheets. It is 
 
 - Weighbridge slips (kanta parchi): Enter gross, tare and net weight; weighbridge slip to bill in one step
 - AI slip entry (Advanced plan): Photograph the weighbridge slip and AI reads date, vehicle number, gross weight and tare weight for the user to check and save
-- Weighbridge integration (Enterprise plan): Weights flow directly from the weighbridge (dharam kanta) into the slip
+- Weighbridge integration (Advanced plan): Weights flow directly from the weighbridge (dharam kanta) into the slip
 - Billing and accounts: Per ton and per cft billing at each party's rate, GST invoices, credit and debit notes, Dr/Cr party ledger with outstanding balances and payment history
 - WhatsApp (Advanced plan): Automatic WhatsApp bills and payment reminders to parties
 - Stock and production: Real-time stock of boulders, gitti (aggregate), dust and sand; production reports and quarry tracking
 - Plant costs: Diesel consumption, machine hours and meter readings, own and hired trucks, daily expenses, payroll and attendance
 - Reports: Automatic daily P&L, monthly reports, party-wise, material-wise and vehicle-wise sales reports
 - Access control: Separate employee logins with limited permissions for munshi, accountant and CA
-- Multi-plant management (Enterprise plan): Manage several crushers from one login, with each plant's data kept separate
+- Multi-plant management (Advanced plan): Manage several crushers from one login, with each plant's data kept separate
 
 ## Plans
 
-- Advanced, Rs 19,999 + GST per year: For a single crusher plant. Crusher entry, sales and boulder slips, party ledger, expenses and stock, with 3 employee logins, automatic WhatsApp alerts, AI slip photo entry and Excel export.
-- Enterprise, Rs 24,999 + GST per year: Everything in Advanced plus 10 employee logins, multi-crusher management and weighbridge integration.
+- Basic, Rs 19,999 + GST per year: For a single crusher plant. Crusher entry, sales and boulder slips, party ledger, expenses, stock, royalty and GST management, with 3 employee logins.
+- Advanced, Rs 24,999 + GST per year: Everything in Basic plus automatic WhatsApp alerts, AI slip photo entry, Excel export, 10 employee logins, multi-crusher management and weighbridge integration.
 
 ## Who it is for
 
@@ -56,8 +56,8 @@ CrusherBook replaces the slip book, the munshi register and Excel sheets. It is 
 ## Frequently asked questions
 
 - Does it support per ton and per cft billing? Yes, for each party and material at its own rate, with GST.
-- Does it support weighbridge integration? Yes, on the Enterprise plan. On the Advanced plan, slips can be read from a photo with AI.
-- Can it manage more than one plant? Yes, on the Enterprise plan.
+- Does it support weighbridge integration? Yes, on the Advanced plan. On the Advanced plan, slips can be read from a photo with AI.
+- Can it manage more than one plant? Yes, on the Advanced plan.
 - Does it send WhatsApp bills and reminders? Yes, automatically on the Advanced plan.
 - Is it available in Hindi? Yes, in Hindi and English.
 - Is there a free demo or free trial? Yes, a free demo is available, and there is a 14-day free trial.

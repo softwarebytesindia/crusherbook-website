@@ -53,7 +53,7 @@ const audiences = [
   {
     icon: Building2,
     title: 'Owners With More Than One Crusher',
-    text: 'Manage every plant in one login, with stock, sales, expenses and profit for each crusher and for all of them together (Enterprise).',
+    text: 'Manage every plant in one login, with stock, sales, expenses and profit for each crusher and for all of them together (Advanced).',
     to: '/stone-crusher-plant-management-software',
   },
   {
@@ -102,7 +102,7 @@ const featureGroups = [
     body: (
       <>
         <L to="/crusher-weighbridge-software">Weighbridge software</L> for slip entry and vehicle records, with AI photo reading
-        (Advanced) and direct weighbridge integration (Enterprise).
+        and direct weighbridge integration on the Advanced plan.
       </>
     ),
   },
@@ -137,7 +137,7 @@ const featureGroups = [
     body: (
       <>
         Automatic daily P&amp;L and monthly reports, party-wise, material-wise and vehicle-wise sales, employee logins with
-        controlled permissions, a <L to="/stone-crusher-management-app">mobile app</L>, and multi-plant support (Enterprise).
+        controlled permissions, a <L to="/stone-crusher-management-app">mobile app</L>, and multi-plant support (Advanced).
       </>
     ),
   },
@@ -174,17 +174,17 @@ const comparisonRows = [
 
 const planSummary = [
   {
-    name: 'Advanced',
+    name: 'Basic',
     price: 'Rs 19,999',
     forWho: 'For a single crusher plant.',
-    text: 'Crusher entry, sales and boulder slips, party ledger, expenses and stock, with 3 employee logins, automatic WhatsApp alerts, AI slip photo entry and Excel export.',
-    popular: true,
+    text: 'Crusher entry, sales and boulder slips, party ledger, expenses, stock, royalty and GST management, with 3 employee logins.',
   },
   {
-    name: 'Enterprise',
+    name: 'Advanced',
     price: 'Rs 24,999',
     forWho: 'For multiple plants and quarry operations.',
-    text: 'Everything in Advanced plus 10 employee logins, multi-crusher management and weighbridge integration.',
+    text: 'Everything in Basic plus automated WhatsApp alerts, AI slip photo entry, Excel export, 10 employee logins, multi-crusher management and weighbridge integration.',
+    popular: true,
   },
 ];
 
@@ -203,7 +203,7 @@ const faqItems = [
   },
   {
     question: 'Does it support weighbridge (dharam kanta) integration?',
-    answer: 'Yes. On the Enterprise plan, weights come straight from your weighbridge into the slip. On the Advanced plan, you can photograph a slip and let AI read it.',
+    answer: 'Yes. On the Advanced plan, weights come straight from your weighbridge into the slip. On the Advanced plan, you can photograph a slip and let AI read it.',
   },
   {
     question: 'Can I bill per ton and per cubic feet (cft)?',
@@ -211,7 +211,7 @@ const faqItems = [
   },
   {
     question: 'Can I manage more than one crusher plant?',
-    answer: "Yes. The Enterprise plan manages several plants from one login and compares sales, stock and expenses plant by plant. Each plant's data stays separate.",
+    answer: "Yes. The Advanced plan manages several plants from one login and compares sales, stock and expenses plant by plant. Each plant's data stays separate.",
   },
   {
     question: 'Does CrusherBook send bills and payment reminders on WhatsApp?',
@@ -251,8 +251,8 @@ const softwareAppSchema = {
   description:
     'Stone crusher management software for India: kanta parchi, boulder entry, gitti sales per ton or cft, stock, party khata, diesel, expenses and daily profit, in English and Hindi.',
   offers: [
-    { '@type': 'Offer', priceCurrency: 'INR', price: '19999', name: 'Advanced', priceSpecification: { '@type': 'UnitPriceSpecification', price: '19999', priceCurrency: 'INR', valueAddedTaxIncluded: false, unitText: 'year' } },
-    { '@type': 'Offer', priceCurrency: 'INR', price: '24999', name: 'Enterprise', priceSpecification: { '@type': 'UnitPriceSpecification', price: '24999', priceCurrency: 'INR', valueAddedTaxIncluded: false, unitText: 'year' } },
+    { '@type': 'Offer', priceCurrency: 'INR', price: '19999', name: 'Basic', priceSpecification: { '@type': 'UnitPriceSpecification', price: '19999', priceCurrency: 'INR', valueAddedTaxIncluded: false, unitText: 'year' } },
+    { '@type': 'Offer', priceCurrency: 'INR', price: '24999', name: 'Advanced', priceSpecification: { '@type': 'UnitPriceSpecification', price: '24999', priceCurrency: 'INR', valueAddedTaxIncluded: false, unitText: 'year' } },
   ],
 };
 
@@ -284,7 +284,7 @@ const faqSchemaJson = `
       "name": "How much does crusher management software cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Prices vary by features and number of plants. CrusherBook has two plans, Advanced at Rs 19,999 and Enterprise at Rs 24,999 per year plus GST, with no hidden setup fee. The pricing section above shows what each plan includes."
+        "text": "Prices vary by features and number of plants. CrusherBook has two plans, Basic at Rs 19,999 and Advanced at Rs 24,999 per year plus GST, with no hidden setup fee. The pricing section above shows what each plan includes."
       }
     },
     {
@@ -292,7 +292,7 @@ const faqSchemaJson = `
       "name": "Does it support weighbridge (dharam kanta) integration?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. On the Enterprise plan, weights come straight from your weighbridge into the slip. On the Advanced plan, you can photograph a slip and let AI read it."
+        "text": "Yes. On the Advanced plan, weights come straight from your weighbridge into the slip. On the Advanced plan, you can photograph a slip and let AI read it."
       }
     },
     {
@@ -308,7 +308,7 @@ const faqSchemaJson = `
       "name": "Can I manage more than one crusher plant?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The Enterprise plan manages several plants from one login and compares sales, stock and expenses plant by plant. Each plant's data stays separate."
+        "text": "Yes. The Advanced plan manages several plants from one login and compares sales, stock and expenses plant by plant. Each plant's data stays separate."
       }
     },
     {

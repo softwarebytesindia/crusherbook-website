@@ -62,7 +62,7 @@ const features = [
   {
     icon: Scale,
     title: 'Weighbridge integration and slip printing',
-    text: 'Enter gross, tare and net weight, or photograph the kanta parchi and let AI read the vehicle number and weights (Advanced). On the Enterprise plan, weights flow straight from your weighbridge into the slip.',
+    text: 'Enter gross, tare and net weight, or photograph the kanta parchi and let AI read the vehicle number and weights (Advanced). On the Advanced plan, weights flow straight from your weighbridge into the slip.',
   },
   {
     icon: Receipt,
@@ -126,19 +126,19 @@ const localItems = [
 
 const plans = [
   {
-    name: 'Advanced',
+    name: 'Basic',
     price: 'Rs 19,999 + GST per year',
     logins: '3',
     plants: 'Single plant',
-    features: 'Crusher entry, sales and boulder slips, party ledger, expenses, stock, plus automatic WhatsApp alerts, AI slip photo entry and Excel export',
-    popular: true,
+    features: 'Crusher entry, sales and boulder slips, party ledger, expenses, stock, royalty and GST management',
   },
   {
-    name: 'Enterprise',
+    name: 'Advanced',
     price: 'Rs 24,999 + GST per year',
     logins: '10',
     plants: 'Multiple plants',
-    features: 'Everything in Advanced, plus multi-crusher management and weighbridge integration',
+    features: 'Everything in Basic, plus automatic WhatsApp alerts, AI slip photo entry, Excel export, multi-crusher management and weighbridge integration',
+    popular: true,
   },
 ];
 
@@ -174,7 +174,7 @@ const problems = [
 const steps = [
   {
     title: 'Record the weighment.',
-    text: 'Enter gross, tare and net weight, or photograph the slip and let AI fill it in (Advanced). On Enterprise, weights come directly from the weighbridge.',
+    text: 'Enter gross, tare and net weight, or on the Advanced plan photograph the slip and let AI fill it in, or take weights directly from the weighbridge.',
   },
   {
     title: 'Bill the sale.',
@@ -211,7 +211,7 @@ const useCases = [
   {
     icon: Building2,
     title: 'Multi-plant groups',
-    text: 'Manage every plant in one login (Enterprise), with stock, sales, expenses and profit for each plant and for all of them together.',
+    text: 'Manage every plant in one login (Advanced), with stock, sales, expenses and profit for each plant and for all of them together.',
   },
   {
     icon: Handshake,
@@ -240,7 +240,7 @@ const faqItems = [
   },
   {
     question: 'What is the price of stone crusher software in India?',
-    answer: 'CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Always check whether setup, training and weighbridge hardware cost extra. CrusherBook has no hidden setup fee.',
+    answer: 'CrusherBook has two plans: Basic at Rs 19,999 + GST per year and Advanced at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Always check whether setup, training and weighbridge hardware cost extra. CrusherBook has no hidden setup fee.',
   },
   {
     question: 'Does crusher software support GST billing?',
@@ -248,7 +248,7 @@ const faqItems = [
   },
   {
     question: 'Can it connect to my weighbridge?',
-    answer: 'Yes. On the Enterprise plan, weights flow from your weighbridge into the slip. On the Advanced plan, you can photograph the slip and AI reads the vehicle number, gross weight and tare weight.',
+    answer: 'Yes. On the Advanced plan, weights flow from your weighbridge into the slip. On the Advanced plan, you can photograph the slip and AI reads the vehicle number, gross weight and tare weight.',
   },
   {
     question: 'Can I bill per ton and per CFT in the same software?',
@@ -264,7 +264,7 @@ const faqItems = [
   },
   {
     question: 'Can I manage multiple crusher plants in one account?',
-    answer: "Yes. The Enterprise plan lets you manage several crusher plants from one login, with sales, stock and expenses for each plant and across all of them. Each plant's data stays separate.",
+    answer: "Yes. The Advanced plan lets you manage several crusher plants from one login, with sales, stock and expenses for each plant and across all of them. Each plant's data stays separate.",
   },
   {
     question: 'Does it work on mobile?',
@@ -322,7 +322,7 @@ const faqSchemaJson = `
       "name": "What is the price of stone crusher software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Always check whether setup, training and weighbridge hardware cost extra. CrusherBook has no hidden setup fee."
+        "text": "CrusherBook has two plans: Basic at Rs 19,999 + GST per year and Advanced at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Always check whether setup, training and weighbridge hardware cost extra. CrusherBook has no hidden setup fee."
       }
     },
     {
@@ -338,7 +338,7 @@ const faqSchemaJson = `
       "name": "Can it connect to my weighbridge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. On the Enterprise plan, weights flow from your weighbridge into the slip. On the Advanced plan, you can photograph the slip and AI reads the vehicle number, gross weight and tare weight."
+        "text": "Yes. On the Advanced plan, weights flow from your weighbridge into the slip. On the Advanced plan, you can photograph the slip and AI reads the vehicle number, gross weight and tare weight."
       }
     },
     {
@@ -370,7 +370,7 @@ const faqSchemaJson = `
       "name": "Can I manage multiple crusher plants in one account?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The Enterprise plan lets you manage several crusher plants from one login, with sales, stock and expenses for each plant and across all of them. Each plant's data stays separate."
+        "text": "Yes. The Advanced plan lets you manage several crusher plants from one login, with sales, stock and expenses for each plant and across all of them. Each plant's data stays separate."
       }
     },
     {

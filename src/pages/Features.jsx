@@ -62,7 +62,7 @@ const featuresData = [
   },
   {
     icon: Receipt,
-    title: 'GST Billing',
+    title: 'GST Management',
     description: 'Generate GST-compliant sales invoices and bills automatically with correct tax slabs. Track input and output GST, and export GST-ready reports for easy filing.',
     color: 'text-teal-600',
     bgColor: 'from-teal-100 to-teal-50',
@@ -180,7 +180,7 @@ export default function Features() {
                 },
                 {
                   '@type': 'Thing',
-                  name: 'GST Billing',
+                  name: 'GST Management',
                   description: 'Generate GST-compliant sales invoices with correct tax slabs and export GST-ready reports for easy filing.',
                 },
                 {

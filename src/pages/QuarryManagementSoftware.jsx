@@ -75,7 +75,7 @@ const contentSections = [
       {
         icon: Truck,
         title: 'Dispatch Tracking by Vehicle and Weighbridge',
-        text: 'Easily identify a specific dispatch by noting the relevant vehicle. You can also note the material and sale against it. Advanced allows key-in or AI slip photo entry; we offer direct integration with the weighbridge as part of Enterprise.',
+        text: 'Easily identify a specific dispatch by noting the relevant vehicle. You can also note the material and sale against it. Basic allows key-in slip entry; Advanced adds AI slip photo entry and direct integration with the weighbridge.',
       },
       {
         icon: Layers,
@@ -138,7 +138,7 @@ const contentSections = [
   },
   {
     title: 'Direct Integration with Weighbridge',
-    lead: "Having the weighbridge data fall into a 'black box' is not helpful. We provide photo-based AI-assisted capture from slips (Advanced) or direct integration (Enterprise). During your free demo, we can test this with your equipment.",
+    lead: "Having the weighbridge data fall into a 'black box' is not helpful. We provide photo-based AI-assisted capture from slips or direct integration (both on Advanced). During your free demo, we can test this with your equipment.",
     items: [
       {
         icon: Scale,
@@ -201,7 +201,7 @@ const contentSections = [
       {
         icon: Smartphone,
         title: 'Check Activity and Key-in Data via Mobile',
-        text: 'Instead of relying on others to photograph the register, you can view the site\'s progress from your smartphone. Furthermore, you can key-in slips while away from the office. We also allow you to consolidate multiple crushers and quarries under Enterprise.',
+        text: 'Instead of relying on others to photograph the register, you can view the site\'s progress from your smartphone. Furthermore, you can key-in slips while away from the office. We also allow you to consolidate multiple crushers and quarries under Advanced.',
       },
     ],
   },
@@ -216,7 +216,7 @@ const steps = [
   },
   {
     title: 'Key-in Weighbridge and Dispatch data.',
-    text: 'This can be done manually, or using the direct integration (Enterprise). Note the vehicle, material, net weight and sale.',
+    text: 'This can be done manually, or using the direct integration (Advanced). Note the vehicle, material, net weight and sale.',
   },
   {
     title: 'Post the royalty and issue bill.',
@@ -235,7 +235,7 @@ const comparisonRows = [
   { label: 'Trucks dispatched', values: ['Data dispersed throughout multiple registers', 'Consolidated per vehicle'] },
   { label: 'Sales of material', values: ['Volumes aggregated', 'Consolidated per material and party'] },
   { label: 'Royalty due', values: ['Computed from individual dispatch volumes', 'Volume, rate and royalty computed per dispatch'] },
-  { label: 'Weighbridge', values: ['Key slip data into register', 'Advanced: AI slip photo; Enterprise: direct'] },
+  { label: 'Weighbridge', values: ['Key slip data into register', 'Advanced: AI slip photo and direct weighbridge'] },
   { label: 'Identify variances in stock', values: ['Upon conducting a stocktake', 'Track movement of material through stages'] },
   { label: 'Prepare bills and monitor receivables', values: ['Consolidated across multiple registers', 'Issue GST bills and monitor party balances'] },
   { label: 'Comply with quarry permits', values: ['Maintain via external Government channels', 'Reference volumes from CrusherBook'] },
@@ -264,7 +264,7 @@ const faqItems = [
   },
   {
     question: 'Will the software interface with my weighbridge?',
-    answer: 'If you purchase the Enterprise package (₹24,999 + GST p.a.), we can implement a direct integration. On the Advanced package, data is keyed in or read by AI from a slip photo. We will assess whether your system is compatible during the free demo.',
+    answer: 'If you purchase the Advanced package (₹24,999 + GST p.a.), we can implement a direct integration. On the Advanced package, data is keyed in or read by AI from a slip photo. We will assess whether your system is compatible during the free demo.',
   },
   {
     question: 'Is the software capable of producing GST bills?',
@@ -272,11 +272,11 @@ const faqItems = [
   },
   {
     question: 'Can I run multiple quarries/leases?',
-    answer: 'Multiple Crushers and Plants can be managed on the Enterprise package. For multiple leases, we can discuss how best to segregate the records during the free demo.',
+    answer: 'Multiple Crushers and Plants can be managed on the Advanced package. For multiple leases, we can discuss how best to segregate the records during the free demo.',
   },
   {
     question: 'How much does the quarry software cost?',
-    answer: 'There are 2 packages available: Advanced (₹19,999 + GST p.a.) and Enterprise (₹24,999 + GST p.a.). There is no initial implementation charge. Only the Enterprise package offers direct integration with the weighbridge.',
+    answer: 'There are 2 packages available: Basic (₹19,999 + GST p.a.) and Advanced (₹24,999 + GST p.a.). There is no initial implementation charge. Only the Advanced package offers direct integration with the weighbridge.',
   },
   {
     question: 'Is the software suitable for Crushers?',

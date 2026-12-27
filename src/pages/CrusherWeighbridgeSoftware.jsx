@@ -70,7 +70,7 @@ const faqSchemaJson = `
       "name": "What is the price of weighbridge software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year, and prices vary by features and logins. Weighbridge integration is on the Enterprise plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes."
+        "text": "CrusherBook has two plans: Basic at Rs 19,999 + GST per year and Advanced at Rs 24,999 + GST per year, and prices vary by features and logins. Weighbridge integration is on the Advanced plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes."
       }
     },
     {
@@ -86,7 +86,7 @@ const faqSchemaJson = `
       "name": "How does weighbridge slip software work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It takes the weight, saves the vehicle, party and material details, and creates the slip. The data then flows into billing, stock and the party ledger automatically. In CrusherBook, you can enter weights, read them from a slip photo (Advanced) or receive them from the weighbridge (Enterprise)."
+        "text": "It takes the weight, saves the vehicle, party and material details, and creates the slip. The data then flows into billing, stock and the party ledger automatically. In CrusherBook, you can enter weights, or on the Advanced plan read them from a slip photo or receive them from the weighbridge."
       }
     },
     {
@@ -94,7 +94,7 @@ const faqSchemaJson = `
       "name": "Does it work with my existing weighbridge indicator?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly. Most weighbridge software works with indicators that send data through RS232 or USB, but compatibility depends on the brand and model. On the Enterprise plan, CrusherBook connects directly to the weighbridge. Send us your indicator's model and we will confirm before you buy."
+        "text": "Possibly. Most weighbridge software works with indicators that send data through RS232 or USB, but compatibility depends on the brand and model. On the Advanced plan, CrusherBook connects directly to the weighbridge. Send us your indicator's model and we will confirm before you buy."
       }
     },
     {
@@ -110,7 +110,7 @@ const faqSchemaJson = `
       "name": "How do I prevent weighbridge fraud and tampering?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use software with separate employee logins, role-based permissions and daily reports, so you control who can enter or view records and can check each day's weighments against the report. CrusherBook gives each employee their own login with permissions you control, and the Enterprise plan adds custom user roles."
+        "text": "Use software with separate employee logins, role-based permissions and daily reports, so you control who can enter or view records and can check each day's weighments against the report. CrusherBook gives each employee their own login with permissions you control, and the Advanced plan adds custom user roles."
       }
     },
     {
@@ -166,7 +166,7 @@ const slipItems = [
   {
     icon: UserCog,
     title: 'Role-based logins to protect your slips',
-    text: 'Every employee works under their own login with controlled permissions, so billing staff can enter slips without accessing restricted pricing or ledger information. On the Enterprise plan, custom user roles let you decide exactly who can enter and who can view what.',
+    text: 'Every employee works under their own login with controlled permissions, so billing staff can enter slips without accessing restricted pricing or ledger information. On the Advanced plan, custom user roles let you decide exactly who can enter and who can view what.',
   },
 ];
 
@@ -191,8 +191,8 @@ const gstItems = [
 const featureItems = [
   {
     icon: Plug,
-    title: 'Weighbridge integration (Enterprise)',
-    text: 'On the Enterprise plan, weights flow straight from your weighbridge into the slip, so every weighment becomes a sales or boulder entry without double work.',
+    title: 'Weighbridge integration (Advanced)',
+    text: 'On the Advanced plan, weights flow straight from your weighbridge into the slip, so every weighment becomes a sales or boulder entry without double work.',
   },
   {
     icon: Boxes,
@@ -217,30 +217,30 @@ const featureItems = [
   {
     icon: Building2,
     title: 'Multi-plant support',
-    text: 'Manage every crusher plant from one login, with stock, sales and expenses for each plant and for all of them together (Enterprise).',
+    text: 'Manage every crusher plant from one login, with stock, sales and expenses for each plant and for all of them together (Advanced).',
   },
 ];
 
 const plans = [
   {
-    name: 'Advanced',
+    name: 'Basic',
     price: 'Rs 19,999 + GST per year',
     logins: '3',
-    features: 'Slip entry, sales and boulder slips, party ledger and stock, plus AI slip photo entry, automatic WhatsApp alerts and Excel export',
-    popular: true,
+    features: 'Manual slip entry, sales and boulder slips, party ledger, stock, royalty and GST management',
   },
   {
-    name: 'Enterprise',
+    name: 'Advanced',
     price: 'Rs 24,999 + GST per year',
     logins: '10',
-    features: 'Everything in Advanced, plus weighbridge integration and multi-crusher management',
+    features: 'Everything in Basic, plus automatic WhatsApp alerts, AI slip photo entry, Excel export, weighbridge integration and multi-crusher management',
+    popular: true,
   },
 ];
 
 const pricingSections = [
   {
     title: 'What affects weighbridge software cost (plan, users, indicator setup)',
-    text: 'Cost depends on the plan, the number of logins and how deeply the software connects to your weighbridge. Direct weighbridge integration is on the Enterprise plan. There is no hidden setup fee on any plan, and if your indicator setup is unusual, message us on WhatsApp before you buy.',
+    text: 'Cost depends on the plan, the number of logins and how deeply the software connects to your weighbridge. Direct weighbridge integration is on the Advanced plan. There is no hidden setup fee on any plan, and if your indicator setup is unusual, message us on WhatsApp before you buy.',
   },
   {
     title: 'Software cost vs hardware cost (load cells, indicator, printer, PC)',
@@ -255,7 +255,7 @@ const steps = [
   },
   {
     title: 'Gross weight.',
-    text: 'The loaded weight is captured, typed in, read by AI from the slip photo (Advanced), or received directly from the weighbridge (Enterprise).',
+    text: 'The loaded weight is captured, typed in, read by AI from the slip photo, or received directly from the weighbridge (both on Advanced).',
   },
   {
     title: 'Tare weight.',
@@ -320,7 +320,7 @@ const faqItems = [
       "name": "What is the price of weighbridge software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year, and prices vary by features and logins. Weighbridge integration is on the Enterprise plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes."
+        "text": "CrusherBook has two plans: Basic at Rs 19,999 + GST per year and Advanced at Rs 24,999 + GST per year, and prices vary by features and logins. Weighbridge integration is on the Advanced plan. The weighbridge hardware itself, including load cells, indicator and printer, is a separate cost, so always compare what each quote includes."
       }
     },
     {
@@ -336,7 +336,7 @@ const faqItems = [
       "name": "How does weighbridge slip software work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It takes the weight, saves the vehicle, party and material details, and creates the slip. The data then flows into billing, stock and the party ledger automatically. In CrusherBook, you can enter weights, read them from a slip photo (Advanced) or receive them from the weighbridge (Enterprise)."
+        "text": "It takes the weight, saves the vehicle, party and material details, and creates the slip. The data then flows into billing, stock and the party ledger automatically. In CrusherBook, you can enter weights, or on the Advanced plan read them from a slip photo or receive them from the weighbridge."
       }
     },
     {
@@ -344,7 +344,7 @@ const faqItems = [
       "name": "Does it work with my existing weighbridge indicator?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly. Most weighbridge software works with indicators that send data through RS232 or USB, but compatibility depends on the brand and model. On the Enterprise plan, CrusherBook connects directly to the weighbridge. Send us your indicator's model and we will confirm before you buy."
+        "text": "Possibly. Most weighbridge software works with indicators that send data through RS232 or USB, but compatibility depends on the brand and model. On the Advanced plan, CrusherBook connects directly to the weighbridge. Send us your indicator's model and we will confirm before you buy."
       }
     },
     {
@@ -360,7 +360,7 @@ const faqItems = [
       "name": "How do I prevent weighbridge fraud and tampering?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use software with separate employee logins, role-based permissions and daily reports, so you control who can enter or view records and can check each day's weighments against the report. CrusherBook gives each employee their own login with permissions you control, and the Enterprise plan adds custom user roles."
+        "text": "Use software with separate employee logins, role-based permissions and daily reports, so you control who can enter or view records and can check each day's weighments against the report. CrusherBook gives each employee their own login with permissions you control, and the Advanced plan adds custom user roles."
       }
     },
     {
@@ -687,7 +687,7 @@ const CrusherWeighbridgeSoftware = () => {
           <div className="max-w-3xl mx-auto text-center">
             <h2 className={sectionHeading}>Compatible Weighbridge Indicators and Hardware</h2>
             <p className={sectionLead}>
-              On the Enterprise plan, CrusherBook connects to your weighbridge, so weights flow straight into the slip instead of
+              On the Advanced plan, CrusherBook connects to your weighbridge, so weights flow straight into the slip instead of
               being typed by hand. Compatibility depends on your indicator's brand and model.
             </p>
             <div className="mt-6 rounded-2xl border border-brand-orange/30 bg-gradient-to-br from-orange-50 via-white to-white p-5 sm:p-6">

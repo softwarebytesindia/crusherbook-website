@@ -57,7 +57,7 @@ const whatIsSections = [
   {
     icon: Users,
     title: 'Who needs it (owners, accountants, multi-plant groups)',
-    text: "Owners who want to know exactly who owes them money today, accountants tired of reconciling paper slips with ledgers, and groups running several crusher plants who need every site's numbers side by side in one login, on the Enterprise plan.",
+    text: "Owners who want to know exactly who owes them money today, accountants tired of reconciling paper slips with ledgers, and groups running several crusher plants who need every site's numbers side by side in one login, on the Advanced plan.",
   },
 ];
 
@@ -126,19 +126,19 @@ const featureItems = [
   {
     icon: ChartColumnBig,
     title: 'Profit and Loss by Plant',
-    text: 'Get an automatic daily P&L, and with multiple plants (Enterprise), see stock and profit for each crusher and for all of them together on one screen, every day.',
+    text: 'Get an automatic daily P&L, and with multiple plants (Advanced), see stock and profit for each crusher and for all of them together on one screen, every day.',
   },
   {
     icon: UserCog,
     title: 'Role-Based Access',
-    text: 'Each employee gets their own login with role-based access, so your munshi can enter slips without seeing your ledgers. Enterprise adds custom user roles for much finer control.',
+    text: 'Each employee gets their own login with role-based access, so your munshi can enter slips without seeing your ledgers. Advanced adds custom user roles for much finer control.',
   },
 ];
 
 const steps = [
   {
     title: 'Weighment.',
-    text: 'Enter gross, tare and net weight, read them from a slip photo with AI (Advanced), or receive them directly from the weighbridge itself (Enterprise).',
+    text: 'Enter gross, tare and net weight, or on the Advanced plan read them from a slip photo with AI or receive them directly from the weighbridge itself.',
   },
   {
     title: 'Sales slip.',
@@ -156,17 +156,17 @@ const steps = [
 
 const plans = [
   {
-    name: 'Advanced',
+    name: 'Basic',
     price: 'Rs 19,999 + GST per year',
     logins: '3',
-    features: 'Crusher entry, sales and boulder slips, party ledger, expenses and stock, in one place, plus automatic WhatsApp alerts, AI slip photo entry and Excel export',
-    popular: true,
+    features: 'Crusher entry, sales and boulder slips, party ledger, expenses, stock, royalty and GST management, in one place',
   },
   {
-    name: 'Enterprise',
+    name: 'Advanced',
     price: 'Rs 24,999 + GST per year',
     logins: '10',
-    features: 'Everything in Advanced plus multi-crusher management, weighbridge integration, custom user roles and priority support',
+    popular: true,
+    features: 'Everything in Basic plus automatic WhatsApp alerts, AI slip photo entry, Excel export, multi-crusher management, weighbridge integration, custom user roles and priority support',
   },
 ];
 
@@ -223,7 +223,7 @@ const faqItems = [
   },
   {
     question: 'What is the price of stone crusher accounting software in India?',
-    answer: 'CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee and includes phone and WhatsApp support on every plan.',
+    answer: 'CrusherBook has two plans: Basic at Rs 19,999 + GST per year and Advanced at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee and includes phone and WhatsApp support on every plan.',
   },
   {
     question: 'Does crusher accounting software support GST?',
@@ -243,15 +243,15 @@ const faqItems = [
   },
   {
     question: 'Can I manage accounts for multiple crusher plants?',
-    answer: "Yes. The Enterprise plan lets you manage several plants from one login and see stock, sales, expenses and profit for each plant, separately or together. Each plant's data stays separate, and one dashboard shows the whole group, so owners compare their sites without calling every manager for numbers each evening.",
+    answer: "Yes. The Advanced plan lets you manage several plants from one login and see stock, sales, expenses and profit for each plant, separately or together. Each plant's data stays separate, and one dashboard shows the whole group, so owners compare their sites without calling every manager for numbers each evening.",
   },
   {
     question: 'Can accounts connect with billing and the weighbridge?',
-    answer: 'Yes. In CrusherBook, a weighment creates the sales slip, you generate the GST invoice from it, and the invoice posts to the party ledger and stock automatically. On the Enterprise plan, weights flow from the weighbridge itself, so nobody keys anything in at the gate, and nothing is typed twice.',
+    answer: 'Yes. In CrusherBook, a weighment creates the sales slip, you generate the GST invoice from it, and the invoice posts to the party ledger and stock automatically. On the Advanced plan, weights flow from the weighbridge itself, so nobody keys anything in at the gate, and nothing is typed twice.',
   },
   {
     question: 'Can my accountant access the data?',
-    answer: 'Yes. You can give your accountant a separate login with limited permissions on plans with multiple logins, and export reports in Excel on the Advanced plan for filing and audits. Enterprise adds custom user roles, so you decide exactly what they can see and what stays completely private to you.',
+    answer: 'Yes. You can give your accountant a separate login with limited permissions on plans with multiple logins, and export reports in Excel on the Advanced plan for filing and audits. Advanced also adds custom user roles, so you decide exactly what they can see and what stays completely private to you.',
   },
 ];
 
@@ -286,7 +286,7 @@ const faqSchemaJson = `
       "name": "What is the price of stone crusher accounting software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee and includes phone and WhatsApp support on every plan."
+        "text": "CrusherBook has two plans: Basic at Rs 19,999 + GST per year and Advanced at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee and includes phone and WhatsApp support on every plan."
       }
     },
     {
@@ -326,7 +326,7 @@ const faqSchemaJson = `
       "name": "Can I manage accounts for multiple crusher plants?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The Enterprise plan lets you manage several plants from one login and see stock, sales, expenses and profit for each plant, separately or together. Each plant's data stays separate, and one dashboard shows the whole group, so owners compare their sites without calling every manager for numbers each evening."
+        "text": "Yes. The Advanced plan lets you manage several plants from one login and see stock, sales, expenses and profit for each plant, separately or together. Each plant's data stays separate, and one dashboard shows the whole group, so owners compare their sites without calling every manager for numbers each evening."
       }
     },
     {
@@ -334,7 +334,7 @@ const faqSchemaJson = `
       "name": "Can accounts connect with billing and the weighbridge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. In CrusherBook, a weighment creates the sales slip, you generate the GST invoice from it, and the invoice posts to the party ledger and stock automatically. On the Enterprise plan, weights flow from the weighbridge itself, so nobody keys anything in at the gate, and nothing is typed twice."
+        "text": "Yes. In CrusherBook, a weighment creates the sales slip, you generate the GST invoice from it, and the invoice posts to the party ledger and stock automatically. On the Advanced plan, weights flow from the weighbridge itself, so nobody keys anything in at the gate, and nothing is typed twice."
       }
     },
     {
@@ -342,7 +342,7 @@ const faqSchemaJson = `
       "name": "Can my accountant access the data?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. You can give your accountant a separate login with limited permissions on plans with multiple logins, and export reports in Excel on the Advanced plan for filing and audits. Enterprise adds custom user roles, so you decide exactly what they can see and what stays completely private to you."
+        "text": "Yes. You can give your accountant a separate login with limited permissions on plans with multiple logins, and export reports in Excel on the Advanced plan for filing and audits. Advanced also adds custom user roles, so you decide exactly what they can see and what stays completely private to you."
       }
     }
   ]

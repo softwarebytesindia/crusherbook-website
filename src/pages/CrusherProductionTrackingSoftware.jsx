@@ -36,7 +36,7 @@ const sections = [
   ['Real-Time Crusher Production Monitoring', 'A plant you cannot see from your phone is hard to manage from another city.', [
     [Smartphone, 'Live Owner Dashboard on Mobile', 'Open the CrusherBook mobile app for sales, stock and daily reports wherever you are, so you know exactly where the plant stands without phoning the site or driving there yourself.'],
     [WifiOff, 'Offline Entry for Weak-Signal Quarry Sites', 'Slips and daily reports keep working offline when the quarry signal drops, and entries sync once you are back online, so weak connectivity never quietly leaves gaps in your records.'],
-    [Building2, 'Multi-Plant View from One Account', 'On the Enterprise plan, one login shows separate and combined stock, sales and expense reports for every plant, so comparing your sites takes one screen instead of many phone calls.'],
+    [Building2, 'Multi-Plant View from One Account', 'On the Advanced plan, one login shows separate and combined stock, sales and expense reports for every plant, so comparing your sites takes one screen instead of many phone calls.'],
   ]],
   ['Production, Dispatch and Stock Reconciliation', 'Output means little unless it matches what left your gate.', [
     [Scale, 'How Production Links to Weighbridge Dispatch', 'Every weighbridge entry reduces stock as soon as a truck is billed, while boulder trips and production add to it, so output, dispatch and stock are read from one record that nobody ever retypes.'],
@@ -55,7 +55,7 @@ const features = [
   ['Diesel', 'consumption tracking with machine and vehicle readings'],
   ['Reports', 'automatic daily and monthly production and profit'],
   ['Mobile', 'sales, stock and daily reports, even offline'],
-  ['Plants', 'separate and combined reports across crushers (Enterprise)'],
+  ['Plants', 'separate and combined reports across crushers (Advanced)'],
 ];
 
 const steps = [
@@ -71,7 +71,7 @@ const rows = [
   ['Diesel and machine readings', 'Loose notes', 'Logged daily'],
   ['Daily production and profit report', 'Built manually', 'Automatic'],
   ['Owner view from a phone', 'Not possible', 'Mobile app, offline support'],
-  ['Several plants in one view', 'Separate files', 'Enterprise plan'],
+  ['Several plants in one view', 'Separate files', 'Advanced plan'],
   ['Built for crusher plants', 'No', 'Yes'],
 ];
 
@@ -89,9 +89,9 @@ const faqs = [
   ['How is production linked to stock and dispatch?', 'Production and boulder trips add to stock, and each weighbridge dispatch reduces it automatically when the truck is billed. Because every movement sits in one record, any gap between what the yard should hold and what you actually see becomes visible quickly, so you can check for leakage or errors.'],
   ['How do I calculate crusher plant yield and recovery?', 'Divide total saleable output by the input quantity and multiply by 100. Tracking this every day shows whether your plant is losing material to dust, wastage or errors. CrusherBook records boulders in and gitti out, so you have both numbers ready for the calculation each day, without searching old registers.'],
   ['Can I track diesel and electricity cost per ton?', 'Yes, you can track diesel. CrusherBook records diesel consumption, machine and vehicle meter readings, and daily expenses such as labour, blasting and repairs, and your daily profit shows how each cost affects the plant’s margin, so you can spot a machine that burns too much fuel and act on it.'],
-  ['Does it work for multiple crusher plants?', 'Yes. The Enterprise plan lets you manage several crusher plants from one login, with separate and combined stock, sales and expense reports for each plant and for the whole group. Each plant’s data stays separate, so owners compare sites on one single screen instead of phoning every single plant manager.'],
-  ['What is the price of crusher production tracking software in India?', 'CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants, and there is no hidden setup fee. Production reports, boulder and stock tracking and diesel tracking are part of the software. Start with a free trial today.'],
-  ['Does it connect with billing and the weighbridge?', 'Yes. In CrusherBook, each weighbridge dispatch reduces stock automatically and flows into the sales slip, GST invoice and party ledger, so production, sales and accounts match. On the Enterprise plan, weights come straight from the weighbridge itself, and on Advanced you can photograph the slip and let AI read it.'],
+  ['Does it work for multiple crusher plants?', 'Yes. The Advanced plan lets you manage several crusher plants from one login, with separate and combined stock, sales and expense reports for each plant and for the whole group. Each plant’s data stays separate, so owners compare sites on one single screen instead of phoning every single plant manager.'],
+  ['What is the price of crusher production tracking software in India?', 'CrusherBook has two plans: Basic at Rs 19,999 + GST per year and Advanced at Rs 24,999 + GST per year. Prices vary by features, logins and plants, and there is no hidden setup fee. Production reports, boulder and stock tracking and diesel tracking are part of the software. Start with a free trial today.'],
+  ['Does it connect with billing and the weighbridge?', 'Yes. In CrusherBook, each weighbridge dispatch reduces stock automatically and flows into the sales slip, GST invoice and party ledger, so production, sales and accounts match. On the Advanced plan, weights come straight from the weighbridge itself, and on Advanced you can photograph the slip and let AI read it.'],
 ];
 
 const schemas = [

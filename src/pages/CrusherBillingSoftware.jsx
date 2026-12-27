@@ -128,41 +128,41 @@ const featureItems = [
   {
     icon: UserCog,
     title: 'Multi-user roles and controlled access',
-    text: 'Each employee gets their own login with role-based access, so your munshi can bill without seeing your ledgers. The Enterprise plan adds custom user roles.',
+    text: 'Each employee gets their own login with role-based access, so your munshi can bill without seeing your ledgers. The Advanced plan adds custom user roles.',
   },
 ];
 
 const plans = [
   {
-    name: 'Advanced',
+    name: 'Basic',
     price: 'Rs 19,999 + GST per year',
     logins: '3',
-    features: 'Sales and boulder slips, party ledger, expenses, stock, plus automatic WhatsApp alerts, AI slip photo entry and Excel export',
-    popular: true,
+    features: 'Sales and boulder slips, party ledger, expenses, stock, royalty and GST management',
   },
   {
-    name: 'Enterprise',
+    name: 'Advanced',
     price: 'Rs 24,999 + GST per year',
     logins: '10',
-    features: 'Everything in Advanced, plus multi-crusher management and weighbridge integration',
+    features: 'Everything in Basic, plus automatic WhatsApp alerts, AI slip photo entry, Excel export, multi-crusher management and weighbridge integration',
+    popular: true,
   },
 ];
 
 const pricingSections = [
   {
     title: 'What affects cost (plan, users and plants)',
-    text: 'Cost depends on your plan, the number of employee logins and the number of plants. Multi-plant management and direct weighbridge integration are on Enterprise. There are no hidden setup fees.',
+    text: 'Cost depends on your plan, the number of employee logins and the number of plants. Multi-plant management and direct weighbridge integration are on Advanced. There are no hidden setup fees.',
   },
   {
     title: 'Questions to ask before you buy (setup, training, support, upgrades)',
-    text: 'Ask every vendor about setup, training, support and upgrade charges. With us there is no hidden setup fee, and our team helps you start with opening balances and move your Excel and Tally data. Every plan includes phone and WhatsApp support plus guided onboarding, with priority support on the Enterprise plan.',
+    text: 'Ask every vendor about setup, training, support and upgrade charges. With us there is no hidden setup fee, and our team helps you start with opening balances and move your Excel and Tally data. Every plan includes phone and WhatsApp support plus guided onboarding, with priority support on the Advanced plan.',
   },
 ];
 
 const steps = [
   {
     title: 'Weighment slip.',
-    text: 'Enter gross, tare and net weight, read them from a slip photo with AI (Advanced), or receive them from the weighbridge (Enterprise).',
+    text: 'Enter gross, tare and net weight, or on the Advanced plan read them from a slip photo with AI or receive them from the weighbridge.',
   },
   {
     title: 'Challan.',
@@ -217,7 +217,7 @@ const faqItems = [
   },
   {
     question: 'What is the price of crusher billing software in India?',
-    answer: 'CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee.',
+    answer: 'CrusherBook has two plans: Basic at Rs 19,999 + GST per year and Advanced at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee.',
   },
   {
     question: 'Does crusher billing software support GST?',
@@ -249,7 +249,7 @@ const faqItems = [
   },
   {
     question: 'Does it connect to the weighbridge?',
-    answer: 'Yes, on the Enterprise plan. Weights flow from your weighbridge into the slip, so you do not re-enter anything before billing. On Advanced, you can photograph a slip and AI reads the weights. Read more on our crusher weighbridge software page.',
+    answer: 'Yes, on the Advanced plan. Weights flow from your weighbridge into the slip, so you do not re-enter anything before billing. On Advanced, you can photograph a slip and AI reads the weights. Read more on our crusher weighbridge software page.',
     link: { text: 'crusher weighbridge software page', to: '/crusher-weighbridge-software' },
   },
 ];
@@ -308,7 +308,7 @@ const faqSchemaJson = `
       "name": "What is the price of crusher billing software in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "CrusherBook has two plans: Advanced at Rs 19,999 + GST per year and Enterprise at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee."
+        "text": "CrusherBook has two plans: Basic at Rs 19,999 + GST per year and Advanced at Rs 24,999 + GST per year. Prices vary by features, logins and plants. Check whether setup, training and support cost extra with any vendor. CrusherBook has no hidden setup fee."
       }
     },
     {
@@ -372,7 +372,7 @@ const faqSchemaJson = `
       "name": "Does it connect to the weighbridge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, on the Enterprise plan. Weights flow from your weighbridge into the slip, so you do not re-enter anything before billing. On Advanced, you can photograph a slip and AI reads the weights. Read more on our crusher weighbridge software page."
+        "text": "Yes, on the Advanced plan. Weights flow from your weighbridge into the slip, so you do not re-enter anything before billing. On Advanced, you can photograph a slip and AI reads the weights. Read more on our crusher weighbridge software page."
       }
     }
   ]

@@ -6,7 +6,7 @@ const tabs = [
   {
     icon: Scale,
     title: 'Weighbridge Integration',
-    description: 'On the Enterprise plan, weights flow straight from your weighbridge (dharam kanta) into the slip, so every weighment becomes a sales or boulder entry without double work.',
+    description: 'On the Advanced plan, weights flow straight from your weighbridge (dharam kanta) into the slip, so every weighment becomes a sales or boulder entry without double work.',
     color: 'bg-brand-orange/10 text-brand-orange'
   },
   {

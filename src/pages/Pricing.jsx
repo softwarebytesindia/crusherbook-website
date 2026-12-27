@@ -5,12 +5,12 @@ import Seo from '../components/Seo';
 
 const plans = [
   {
-    name: 'Advanced',
+    name: 'Basic',
     price: 'Rs 19,999',
     period: '+ GST / year',
-    badge: 'Most Popular',
-    popular: true,
-    description: 'Entry, records and ledger, with automated WhatsApp alerts and AI auto entry.',
+    badge: 'Starter',
+    popular: false,
+    description: 'For one plant: entry, records, ledger, royalty and GST.',
     features: [
       'Crusher entry',
       'Manage records',
@@ -18,22 +18,24 @@ const plans = [
       'Sales & boulder entry',
       'Expense management',
       'Stock movement',
-      'Automated WhatsApp alerts',
-      'AI auto entry (slip photo upload)',
       'Dispatch flow',
-      'Excel export of reports',
+      'Royalty management',
+      'GST management',
       '3 employee logins',
     ],
   },
   {
-    name: 'Enterprise',
+    name: 'Advanced',
     price: 'Rs 24,999',
     period: '+ GST / year',
-    badge: 'Best Value',
-    popular: false,
-    description: 'For multi-crusher management and weightbridge integration.',
+    badge: 'Most Popular',
+    popular: true,
+    description: 'Everything, with automated WhatsApp, AI auto entry, multi-crusher and weightbridge.',
     features: [
-      'Everything in Advanced',
+      'Everything in Basic',
+      'Automated WhatsApp alerts',
+      'AI auto entry (slip photo upload)',
+      'Excel export of reports',
       'Multi-crusher management',
       'Weightbridge integration',
       'Faster weight capture',
@@ -70,7 +72,7 @@ export default function Pricing() {
     <div className="w-full bg-white">
       <Seo
         title="CrusherBook Pricing - Affordable Stone Crusher ERP Plans"
-        description="CrusherBook ERP pricing: Advanced Rs 19,999 + GST per year with automated WhatsApp & AI entry, Enterprise Rs 24,999 + GST per year with multi-crusher & weightbridge. All include 14-day free trial. Start today!"
+        description="CrusherBook ERP pricing: Basic Rs 19,999 + GST per year with royalty & GST management, Advanced Rs 24,999 + GST per year with automated WhatsApp, AI entry, multi-crusher & weightbridge. All include 14-day free trial. Start today!"
         path="/pricing"
         keywords={[
           'crusher software pricing',
@@ -88,7 +90,7 @@ export default function Pricing() {
             priceCurrency: 'INR',
             price: '19999',
             valueAddedTaxIncluded: false,
-            pricingCategory: 'Advanced Plan',
+            pricingCategory: 'Basic Plan',
           },
           {
             '@context': 'https://schema.org',
@@ -96,7 +98,7 @@ export default function Pricing() {
             priceCurrency: 'INR',
             price: '24999',
             valueAddedTaxIncluded: false,
-            pricingCategory: 'Enterprise Plan',
+            pricingCategory: 'Advanced Plan',
           },
         ]}
       />
@@ -133,7 +135,7 @@ export default function Pricing() {
             transition={{ duration: 0.4, delay: 0.15 }}
             className="text-xs text-white/70 sm:text-sm"
           >
-            Two yearly plans, prices plus GST. Advanced for one plant with automated WhatsApp. Enterprise for multi-crusher and weightbridge.
+            Two yearly plans, prices plus GST. Basic for records, royalty and GST. Advanced adds automated WhatsApp, AI entry, multi-crusher and weightbridge.
           </motion.p>
         </div>
       </section>
@@ -200,7 +202,7 @@ export default function Pricing() {
               <div>
                 <h2 className="text-base sm:text-lg font-bold">Need Help Choosing?</h2>
                 <p className="mt-1 text-xs sm:text-sm text-white/75">
-                  Advanced for one plant with automated WhatsApp alerts, AI auto entry & 3 employee logins. Enterprise for multi-crusher management, weightbridge integration & 10 employee logins. Prices are plus 18% GST.
+                  Basic for one plant with records, royalty & GST management and 3 employee logins. Advanced adds automated WhatsApp alerts, AI auto entry, multi-crusher management, weightbridge integration & 10 employee logins. Prices are plus 18% GST.
                 </p>
               </div>
               <ContactActions align="left" compact primaryLabel="Get Pricing on WhatsApp" secondaryLabel="Call for Demo" />
